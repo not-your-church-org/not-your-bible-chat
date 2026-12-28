@@ -184,7 +184,7 @@
 
   /* ==================== APP STATE ==================== */
   const urlLang = (new URLSearchParams(location.search).get("lang") || "").toLowerCase().trim();
-  let lang = UI[urlLang] ? urlLang : store.get("nybc_lang", "ro");
+  let lang = "en";
   if (!UI[lang]) lang = "ro";
 
   let selectedCurrency = UI[urlLang]

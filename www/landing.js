@@ -569,19 +569,7 @@
   };
 
   const $ = (id) => document.getElementById(id);
-  let ldLang = (() => {
-    const u = (new URLSearchParams(location.search).get("lang") || "").toLowerCase();
-    if (UI_TBC[u]) {
-      try { localStorage.setItem("nybc_lang", JSON.stringify(u)); } catch (_) {}
-      return u;
-    }
-    try {
-      const s = JSON.parse(localStorage.getItem("nybc_lang") || "null");
-      if (s && UI_TBC[s]) return s;
-    } catch (_) {}
-    const nav = (navigator.language || "ro").toLowerCase();
-    return nav.startsWith("de") ? "de" : nav.startsWith("en") ? "en" : "ro";
-  })();
+  let ldLang = "en";
 
   let ldCurr = (() => {
     try {

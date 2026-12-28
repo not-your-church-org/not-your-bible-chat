@@ -3,7 +3,7 @@
   "use strict";
 
   const cfg = window.DAILY_SURPRISE_CONFIG || {};
-  const lang = (cfg.lang || document.documentElement.lang || "ro").slice(0, 2);
+  const lang = "en";
   const editUrl = cfg.editUrl || "";
   const dataUrl = cfg.dataUrl || "./gandul-zilei.json";
   const storageKey = cfg.storageKey || "daily_surprise_opened_date_v1";
