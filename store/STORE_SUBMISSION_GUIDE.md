@@ -73,5 +73,5 @@ Din [Apple Developer Portal](https://developer.apple.com) & [App Store Connect](
 
 ## 5. Ultimele 2 verificări de business înainte de „Submit for Review”
 
-1. **Datele juridice PFA:** completează cele 8 marcaje `[TODO_LAUNCH: ...]` din `shared/privacy.html` și `shared/terms.html`, apoi rulează `npm run sync:surfaces` și `npm run check:launch:strict`.
+1. **Verificări legale & build:** `shared/privacy.html` și `shared/terms.html` nu mai au marcaje `[TODO_LAUNCH]`. Rulează `npm run sync:surfaces:check` și `npm run check:launch:strict` înainte de submit.
 2. **Denumirea în magazine:** verifică riscul de confuzie al mărcii „Not Your Bible Chat” față de „Bible Chat” înainte de depunerea publică în App Store și Google Play.
