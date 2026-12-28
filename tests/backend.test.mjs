@@ -1264,10 +1264,9 @@ test("Confidențialitate unificată & securitate: zero Vercel/Gemini în privacy
   const tEn = canonicalTerms.split('id="en"')[1].split('id="de"')[0];
   const tDe = canonicalTerms.split('id="de"')[1];
   for (const [label, sec] of [["RO", tRo], ["EN", tEn], ["DE", tDe]]) {
-    assert.match(sec, /Anthropic/, `Terms ${label} trebuie să menționeze Anthropic`);
-    assert.match(sec, /Stripe/, `Terms ${label} trebuie să menționeze Stripe`);
-    assert.match(sec, /30/, `Terms ${label} trebuie să menționeze retenția 30 zile`);
-    assert.match(sec, /DELETE \/api\/sync/, `Terms ${label} trebuie să menționeze DELETE /api/sync`);
+    assert.doesNotMatch(sec, /TODO_LAUNCH/, `Terms ${label} nu trebuie să mai conțină TODO_LAUNCH`);
+    assert.match(sec, /11constantindan@gmail\.com/, `Terms ${label} trebuie să menționeze emailul de contact`);
+    assert.match(sec, /Constantin Daniel Ziegler/, `Terms ${label} trebuie să menționeze operatorul`);
   }
 
   // 6. Anti-CLS font preloads (Plus Jakarta Sans + Fraunces), metric-matched fallbacks & fixed demo chat height
