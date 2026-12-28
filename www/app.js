@@ -3300,7 +3300,7 @@
     }
   });
 
-  byId("btnExportJson").addEventListener("click", async () => {
+  byId("btnExportJson")?.addEventListener("click", async () => {
     const json = JSON.stringify({ notes: getCombinedNotes(), daily: cloudDaily, qas: cloudQas, plans: cloudPlans }, null, 2);
     try {
       await navigator.clipboard.writeText(json);
