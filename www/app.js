@@ -2287,6 +2287,7 @@
   function renderAdminLists() {
     // 1. Lessons
     const lsBox = byId("adminLessonsList");
+    if (!lsBox) return;
     lsBox.innerHTML = "";
     getCombinedNotes().forEach((n) => {
       const card = document.createElement("div");
