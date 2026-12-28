@@ -426,7 +426,7 @@
       heroMicro: "No ads. No pressure. No guilt — just honest conversations, available any time.",
       missionTitle: "Our Mission — Without the Performance",
       missionSub: "\"Not your bible chat\" was built for thoughtful people who still care about meaning, peace, and truth — yet are done with rigid sermons and canned answers.",
-      missionBridge: "See \"Not your bible chat\" in action — start free →",
+      missionBridge: "See \"Not your bible chat\" in action →",
       hubTitle: "Grow in peace and honesty with every tap",
       hubSub: "Everything you need for a calm 3-minute daily rhythm in one focused, ad-free app.",
       featTitle: "Discover \"Not your bible chat\"’s Top Features",
@@ -446,8 +446,8 @@
       dirTitle: "Explore Verses & Guides by Emotion",
       dirSub: "Find grounded words for the exact moment you are walking through.",
       dirBridge: "Find the verse for this moment →",
-      pricingTitle: "Simple, transparent plans — start free, upgrade anytime",
-      pricingSub: "Start free daily with no sign-up. Premium unlocks up to 100 AI messages/day, all 3 voices, and every guided plan — plus free scholarships if needed.",
+      pricingTitle: "Completely free",
+      pricingSub: "Everything in this app is free with no sign-up, no card, and zero ads.",
       finalTitle: "Ready for an honest, guilt-free space of peace in your pocket?",
       finalSub: "Answer 2 quick questions and unlock your personalized daily plan right now.",
       finalCta: "Get started →",
@@ -827,7 +827,7 @@
       videoTag: "Why this app exists",
       freeStripTitle: "🎁 Free Plan — $0 Forever",
       freeStripDesc: "Includes the library chat, Daily Reflection, Mood Verses, Bible Quiz, and Private Offline Journal. Zero ads.",
-      freeStripBtn: "Start Free →",
+      freeStripBtn: "Start →",
       pricingSafety: "This is not a therapy session. In acute crisis call 988 (US/CA)",
       demos: [
         {
@@ -1217,7 +1217,7 @@
       const pfx = ldLang === "ro" ? "Începe cu" : ldLang === "de" ? "Starten mit" : "Start with";
       $("btnSubscribeNow").textContent = `${pfx} ${plan.price} ${plan.period} →`;
     }
-    if ($("sidePriceBadge")) $("sidePriceBadge").textContent = ldLang === "ro" ? "7 zile gratuit" : ldLang === "de" ? "7 Tage gratis" : "7-day free trial";
+    if ($("sidePriceBadge")) $("sidePriceBadge").textContent = "";
     if ($("mobNavSupporter")) $("mobNavSupporter").textContent = "Pro";
     document.querySelectorAll(".cycle-btn").forEach((b) => b.classList.toggle("active", b.dataset.cycle === activeCycle));
   }
