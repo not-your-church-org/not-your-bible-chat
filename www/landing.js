@@ -735,7 +735,7 @@
       freeStripTitle: "🎁 Planul Gratuit — 0 lei mereu",
       freeStripDesc: "Include chatul din bibliotecă, Reflecția Zilei, Versete pe stări, Quiz Biblic și Jurnalul privat offline. Fără reclame.",
       freeStripBtn: "Începe gratuit →",
-      pricingSafety: "🛡️ AI-ul poate greși și nu înlocuiește psihoterapia. În crize acute apelează 112 (RO/UE), 988 (SUA/CA) sau 0800 111 0 111 (DE).",
+      pricingSafety: "This is not a therapy session. In acute crisis call 988 (US/CA)",
       demos: [
         {
           chip: "Când Dumnezeu tace",
@@ -828,7 +828,7 @@
       freeStripTitle: "🎁 Free Plan — $0 Forever",
       freeStripDesc: "Includes the library chat, Daily Reflection, Mood Verses, Bible Quiz, and Private Offline Journal. Zero ads.",
       freeStripBtn: "Start Free →",
-      pricingSafety: "🛡️ AI can make mistakes and is not psychotherapy. In acute crisis call 988 (US/CA), 112 (EU/RO), or 0800 111 0 111 (DE).",
+      pricingSafety: "This is not a therapy session. In acute crisis call 988 (US/CA)",
       demos: [
         {
           chip: "When God feels silent",
@@ -921,7 +921,7 @@
       freeStripTitle: "🎁 Kostenlos-Plan — 0 € dauerhaft",
       freeStripDesc: "Enthält den Bibliothek, Tagesimpuls, Stimmungsverse, Bibel-Quiz und privates Offline-Journal. Ohne Werbung.",
       freeStripBtn: "Kostenlos starten →",
-      pricingSafety: "🛡️ KI kann Fehler machen und ersetzt keine Psychotherapie. Bei akuten Krisen: 0800 111 0 111 (DE), 112 (EU) oder 988 (US).",
+      pricingSafety: "This is not a therapy session. In acute crisis call 988 (US/CA)",
       demos: [
         {
           chip: "Wenn Gott schweigt",
