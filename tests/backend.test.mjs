@@ -723,7 +723,7 @@ test("SEO: www/index.html are hreflang & Search/Cmd+K; public/index.html (PWA) a
   for (const id of ["tbcCmdBtn", "tbcCmdOverlay", "tbcStickyBar", "tbcResourcesDrop"]) {
     assert.match(wwwIdx, new RegExp(`id="${id}"`), `Lipsește #${id} în www/index.html`);
   }
-  assert.match(wwwIdx, /href="tel:0800801200"/);
+  assert.match(wwwIdx, /This is not a therapy session\. In acute crisis call 988 \(US\/CA\)/);
   assert.match(wwwIdx, /href="tel:988"/);
 
   const pubApp = fs.readFileSync(new URL("../public/app.js", import.meta.url), "utf8");
