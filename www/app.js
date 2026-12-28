@@ -696,21 +696,23 @@
   }
 
   function populateAdminConfigForm() {
+    if (!byId("cfgAi")) return;
     if (byId("cfgApiBase")) byId("cfgApiBase").value = adminConfig.apiBaseUrl || publicConfig.apiBaseUrl || "";
     byId("cfgAi").value = adminConfig.aiInstructions || publicConfig.aiInstructions || "";
-    byId("cfgLinkRon").value = adminConfig.paymentLinks?.ronUrl || "";
-    byId("cfgLinkEur").value = adminConfig.paymentLinks?.eurUrl || "";
-    byId("cfgLinkUsd").value = adminConfig.paymentLinks?.usdUrl || "";
-    byId("cfgCodes").value = Array.isArray(adminConfig.supporterCodes) ? adminConfig.supporterCodes.join(", ") : "";
+    if (byId("cfgLinkRon")) byId("cfgLinkRon").value = adminConfig.paymentLinks?.ronUrl || "";
+    if (byId("cfgLinkEur")) byId("cfgLinkEur").value = adminConfig.paymentLinks?.eurUrl || "";
+    if (byId("cfgLinkUsd")) byId("cfgLinkUsd").value = adminConfig.paymentLinks?.usdUrl || "";
+    if (byId("cfgCodes")) byId("cfgCodes").value = Array.isArray(adminConfig.supporterCodes) ? adminConfig.supporterCodes.join(", ") : "";
   }
 
   function updateAdminUI() {
+    if (!byId("adminStateText")) return;
     const t = UI[lang];
     byId("adminStateText").textContent = adminUnlocked ? t.adminUnlocked : t.adminLocked;
-    byId("adminLoginForm").style.display = adminUnlocked ? "none" : "flex";
-    byId("btnAdminLogout").style.display = adminUnlocked ? "inline-flex" : "none";
-    byId("btnAdminLogin").textContent = t.adminBtnUnlock;
-    byId("btnAdminLogout").textContent = t.adminBtnLogout;
+    if (byId("adminLoginForm")) byId("adminLoginForm").style.display = adminUnlocked ? "none" : "flex";
+    if (byId("btnAdminLogout")) byId("btnAdminLogout").style.display = adminUnlocked ? "inline-flex" : "none";
+    if (byId("btnAdminLogin")) byId("btnAdminLogin").textContent = t.adminBtnUnlock;
+    if (byId("btnAdminLogout")) byId("btnAdminLogout").textContent = t.adminBtnLogout;
   }
 
   /* ==================== VIRAL 1080x1350 STORY CARD PNG GENERATOR ==================== */
@@ -2285,6 +2287,7 @@
   function renderAdminLists() {
     // 1. Lessons
     const lsBox = byId("adminLessonsList");
+    if (!lsBox) return;
     lsBox.innerHTML = "";
     getCombinedNotes().forEach((n) => {
       const card = document.createElement("div");
@@ -3097,7 +3100,7 @@
     });
   });
 
-  byId("adminLoginForm").addEventListener("submit", async (e) => {
+  byId("adminLoginForm")?.addEventListener("submit", async (e) => {
     e.preventDefault();
     const pass = byId("adminPasswordInput").value.trim();
     byId("adminPasswordInput").value = "";
@@ -3105,7 +3108,7 @@
     renderAdminLists();
   });
 
-  byId("btnAdminLogout").addEventListener("click", () => {
+  byId("btnAdminLogout")?.addEventListener("click", () => {
     adminUnlocked = false;
     adminPassword = "";
     store.set("nybc_admin_pass", "");
@@ -3114,14 +3117,14 @@
     byId("adminStatus").textContent = "Deconectat din Admin Cloud.";
   });
 
-  byId("btnCancelLessonEdit").addEventListener("click", () => {
+  byId("btnCancelLessonEdit")?.addEventListener("click", () => {
     byId("lessonForm").reset();
     byId("lsEditId").value = "";
     byId("btnSaveLesson").textContent = "Publică lecția";
     byId("btnCancelLessonEdit").style.display = "none";
   });
 
-  byId("lessonForm").addEventListener("submit", async (e) => {
+  byId("lessonForm")?.addEventListener("submit", async (e) => {
     e.preventDefault();
     const editId = byId("lsEditId").value.trim();
     const payload = {
@@ -3170,7 +3173,7 @@
     renderAll();
   });
 
-  byId("dailyAdminForm").addEventListener("submit", async (e) => {
+  byId("dailyAdminForm")?.addEventListener("submit", async (e) => {
     e.preventDefault();
     const st = byId("dailyAdminStatus");
     if (!adminUnlocked) {
@@ -3202,7 +3205,7 @@
     }
   });
 
-  byId("qaAdminForm").addEventListener("submit", async (e) => {
+  byId("qaAdminForm")?.addEventListener("submit", async (e) => {
     e.preventDefault();
     const st = byId("qaAdminStatus");
     if (!adminUnlocked) {
@@ -3231,7 +3234,7 @@
     }
   });
 
-  byId("planAdminForm").addEventListener("submit", async (e) => {
+  byId("planAdminForm")?.addEventListener("submit", async (e) => {
     e.preventDefault();
     const st = byId("planAdminStatus");
     if (!adminUnlocked) {
@@ -3263,7 +3266,7 @@
     }
   });
 
-  byId("configAdminForm").addEventListener("submit", async (e) => {
+  byId("configAdminForm")?.addEventListener("submit", async (e) => {
     e.preventDefault();
     const st = byId("configAdminStatus");
     if (!adminUnlocked) {
@@ -3298,7 +3301,7 @@
     }
   });
 
-  byId("btnExportJson").addEventListener("click", async () => {
+  byId("btnExportJson")?.addEventListener("click", async () => {
     const json = JSON.stringify({ notes: getCombinedNotes(), daily: cloudDaily, qas: cloudQas, plans: cloudPlans }, null, 2);
     try {
       await navigator.clipboard.writeText(json);
@@ -3438,7 +3441,7 @@
   }
 
   // Boot
-  byId("daDate").value = todayKey();
+  if (byId("daDate")) byId("daDate").value = todayKey();
   applyLanguage(lang);
   const bootParams = new URLSearchParams(location.search);
   const bootTopic = (bootParams.get("topic") || "").toLowerCase().trim();
