@@ -196,7 +196,9 @@
     : store.get("nybc_curr", lang === "ro" ? "RON" : lang === "de" ? "EUR" : "USD");
   if (!CURRENCIES[selectedCurrency]) selectedCurrency = "RON";
 
-  let settings = store.get("nybc_settings", { aiMode: "hybrid", humor: "classic", geminiKey: "" });
+  let settings = store.get("nybc_settings", { aiMode: "offline", humor: "classic", geminiKey: "" });
+  settings.aiMode = "offline";
+  settings.geminiKey = "";
   if (!["counseling", "classic", "standup"].includes(settings.humor)) settings.humor = "classic";
 
   let supporter = store.get("nybc_supporter", { active: false, plan: "", currency: "" });
@@ -1194,7 +1196,7 @@
       if (byId("nativeMissionDesc")) byId("nativeMissionDesc").textContent = nativeCopy.mDesc;
     }
 
-    byId("supporterActivePill").style.display = supporter.active ? "inline-flex" : "none";
+    if (byId("supporterActivePill")) byId("supporterActivePill").style.display = "none";
     if (supporter.active) {
       byId("sideMiniTitle").textContent = t.supporterActiveBadge;
     } else {
@@ -1203,9 +1205,9 @@
 
     // Update multi-currency pricing display (5 lei / 1 € / 1 $)
     const cur = CURRENCIES[selectedCurrency];
-    byId("freeTierPrice").textContent = cur.free;
-    byId("proPriceBig").textContent = cur.label;
-    byId("btnSubscribeNow").textContent = t.subscribeBtn.replace("{price}", cur.label);
+    if (byId("freeTierPrice")) byId("freeTierPrice").textContent = cur.free;
+    if (byId("proPriceBig")) byId("proPriceBig").textContent = cur.label;
+    if (byId("btnSubscribeNow")) byId("btnSubscribeNow").textContent = t.subscribeBtn.replace("{price}", cur.label);
     document.querySelectorAll(".curr-btn").forEach((b) => {
       b.classList.toggle("active", b.dataset.curr === selectedCurrency);
     });
@@ -1322,6 +1324,9 @@
     if (!recentMessages.length || recentMessages[recentMessages.length - 1].role !== "user" || recentMessages[recentMessages.length - 1].content !== question) {
       recentMessages.push({ role: "user", content: question });
     }
+
+    // Policy alignment: local-library only — no remote AI backend and no personal Gemini API calls.
+    return null;
 
     if (!settings.geminiKey && canUseRemoteApi()) {
       trackMetric("chat_sent");
@@ -2868,7 +2873,7 @@
     });
   });
 
-  byId("btnSubscribeNow").addEventListener("click", async () => {
+  byId("btnSubscribeNow")?.addEventListener("click", async () => {
     trackMetric("checkout_start");
     const st = byId("subscribeStatus");
     st.textContent = "Se pregătește plata securizată...";
@@ -2968,15 +2973,15 @@
     }
   })();
 
-  // Local settings
-  byId("aiModeSelect").value = settings.aiMode;
-  byId("geminiKeyInput").value = settings.geminiKey || "";
-  byId("btnSaveSettings").addEventListener("click", () => {
-    settings.aiMode = byId("aiModeSelect").value;
-    settings.geminiKey = byId("geminiKeyInput").value.trim();
+  // Local settings (AI engine & Gemini API key intentionally removed to match local-library-only policy)
+  if (byId("aiModeSelect")) byId("aiModeSelect").value = "offline";
+  if (byId("geminiKeyInput")) byId("geminiKeyInput").value = "";
+  byId("btnSaveSettings")?.addEventListener("click", () => {
+    settings.aiMode = "offline";
+    settings.geminiKey = "";
     store.set("nybc_settings", settings);
     updateSupporterUI();
-    byId("settingsStatus").textContent = "✓ Setările au fost salvate!";
+    if (byId("settingsStatus")) byId("settingsStatus").textContent = "✓ Local settings saved.";
   });
   // JSON Backup Export & Import (journal, custom verses, custom characters, chat)
   if (byId("btnBackupExport")) {

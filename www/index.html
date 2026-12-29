@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://not-your-church-org.github.io https://api.web3forms.com https://formspree.io https://api.github.com; base-uri 'self'; form-action 'self' https://api.web3forms.com https://formspree.io; object-src 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>"Not your bible chat" — Liniște zilnică &amp; Chat din biblioteca biblică, fără predici</title>
-  <meta name="description" content="Liniște sufletească și răspunsuri sincere — reflecții zilnice de 3 minute, versete pe stări, ghiduri pentru anxietate și church-hurt, create de Constantin Ziegler (M.A. Teologie, 20+ ani experiență)." />
+  <title>Not Your Bible Chat — Local Reflection Library</title>
+  <meta name="description" content="Free, local-library reflection app with no AI backend and no subscriptions." />
   <link rel="canonical" href="https://not-your-church-org.github.io/not-your-bible-chat/" />
   <link rel="alternate" hreflang="ro" href="https://not-your-church-org.github.io/not-your-bible-chat/?lang=ro" />
   <link rel="alternate" hreflang="en" href="https://not-your-church-org.github.io/not-your-bible-chat/?lang=en" />
   <link rel="alternate" hreflang="de" href="https://not-your-church-org.github.io/not-your-bible-chat/?lang=de" />
   <link rel="alternate" hreflang="x-default" href="https://not-your-church-org.github.io/not-your-bible-chat/" />
   <meta property="og:type" content="website" />
-  <meta property="og:locale" content="ro_RO" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:locale:alternate" content="de_DE" />
   <meta property="og:site_name" content="&quot;Not your bible chat&quot;" />
@@ -263,7 +263,7 @@
 
             <div class="tbc-stage-chips" aria-hidden="true">
               <span class="tbc-stage-pill" id="tbcStagePill1">🔥 Ritm zilnic 3 min</span>
-              <span class="tbc-stage-pill" id="tbcStagePill2">🛡️ Sigur în crize · 112 / 988</span>
+              <span class="tbc-stage-pill" id="tbcStagePill2">🛡️ Crisis-safe · 988 / findahelpline.com</span>
             </div>
           </div>
         </div>
@@ -780,11 +780,11 @@
 
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
           <div class="lang-switch" role="group" aria-label="Language" hidden style="display:none">
-            <button type="button" class="lang-btn active" data-lang="ro">RO</button>
-            <button type="button" class="lang-btn" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="ro">RO</button>
+            <button type="button" class="lang-btn active" data-lang="en">EN</button>
             <button type="button" class="lang-btn" data-lang="de">DE</button>
           </div>
-          <button type="button" class="btn btn-outline btn-sm" id="btnThemeToggle" style="padding:5px 10px;font-size:0.74rem;">🌙 Mod Noapte</button>
+          <button type="button" class="btn btn-outline btn-sm" id="btnThemeToggle" style="padding:5px 10px;font-size:0.74rem;">🌙 Dark Mode</button>
         </div>
         <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;font-size:0.72rem;">
           <a href="#" id="btnViewLanding" data-t="appExtra.viewLanding" style="font-weight:700;color:var(--sage);text-decoration:none;">Prezentare</a>
@@ -803,15 +803,15 @@
           <img src="constantin-ziegler.jpg" width="1024" height="763" alt="Constantin Ziegler" class="avatar-ring" style="width:36px;height:36px;" loading="lazy" decoding="async">
           <div style="min-width:0;">
             <div class="brand-title" style="font-size:0.95rem;">"Not your bible chat"</div>
-            <div class="brand-sub" id="mobBrandSub" style="font-size:0.68rem;">20+ ani Counseling · 5 lei / 5€ / 5$</div>
+            <div class="brand-sub" id="mobBrandSub" style="font-size:0.68rem;">Free · Local reflection library</div>
           </div>
         </div>
         <div style="display:flex;align-items:center;gap:6px;">
-          <a href="?landing=1" class="btn btn-outline btn-sm" id="btnMobAbout" data-go-top style="padding:6px 9px;font-size:0.72rem;text-decoration:none;">Despre</a>
+          <a href="?landing=1" class="btn btn-outline btn-sm" id="btnMobAbout" data-go-top style="padding:6px 9px;font-size:0.72rem;text-decoration:none;">About</a>
           <button type="button" class="btn btn-outline btn-sm" id="btnMobTheme" aria-label="Toggle night mode" style="padding:5px 8px;font-size:0.78rem;">🌙</button>
           <div class="lang-switch" role="group" aria-label="Language" hidden style="display:none">
-            <button type="button" class="lang-btn active" data-lang="ro">RO</button>
-            <button type="button" class="lang-btn" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="ro">RO</button>
+            <button type="button" class="lang-btn active" data-lang="en">EN</button>
             <button type="button" class="lang-btn" data-lang="de">DE</button>
           </div>
         </div>
@@ -1121,66 +1121,20 @@
         </div>
       </section>
 
-      <!-- ==================== VIEW 4: SUPPORTER (5 LEI / 1 EUR / 1 USD) & APP ==================== -->
+      <!-- ==================== VIEW 4: FREE ACCESS & APP ==================== -->
       <section class="view" id="view-supporter">
         <div class="container">
           <div>
-            <span class="eyebrow">PASSION, NOT PROFIT · ZERO GUILT PAYWALLS</span>
-            <h1 id="supporterTitle" style="font-size:1.8rem;margin-top:8px;">Acces Gratuit</h1>
-            <p id="supporterSub" style="color:var(--muted);font-size:0.95rem;margin-top:6px;max-width:740px;"></p>
+            <span class="eyebrow">FREE ACCESS · NO SUBSCRIPTIONS</span>
+            <h1 id="supporterTitle" style="font-size:1.8rem;margin-top:8px;">Free Access</h1>
+            <p id="supporterSub" style="color:var(--muted);font-size:0.95rem;margin-top:6px;max-width:740px;">All current reflections, guides, and local library features are free, with no AI backend and no paid tiers.</p>
           </div>
 
-          <!-- Native Mobile Store Edition Info (Apple Guideline 3.1.1 & Google Play compliant) -->
-          <div class="card card-cream native-only-info" id="nativeMissionCard">
-            <span class="eyebrow" style="background:var(--sage-soft);color:var(--sage);">✓ EDIȚIE MOBILĂ DESCHISĂ · ZERO RECLAME</span>
-            <h3 id="nativeMissionTitle" style="font-size:1.25rem;margin-top:10px;">Construit din pasiune &amp; 20+ ani de consiliere umană</h3>
+          <div class="card card-cream" id="nativeMissionCard">
+            <h3 id="nativeMissionTitle" style="font-size:1.25rem;margin-top:4px;">Local reflection library only</h3>
             <p id="nativeMissionDesc" style="color:var(--muted);font-size:0.9rem;margin-top:6px;line-height:1.55;">
-              "Not your bible chat" a fost creat de Constantin Daniel Ziegler (M.A. Teologie, Friedensau · 20+ ani de consiliere) ca o alternativă onestă, caldă și lipsită de dogmatism la instituțiile religioase rigide. În această ediție mobilă ai acces liber la chatul din bibliotecă, reflecțiile zilnice, planurile ghidate și jurnalul privat — fără reclame și fără presiune.
+              No paid plans, no free trials, no AI server, and no advertising trackers. Notes and preferences stay locally on your device.
             </p>
-          </div>
-
-          <!-- Currency & Billing Cycle Switcher (Web Only) -->
-          <div class="web-only-billing" id="supporterCurrencyBar" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
-            <div class="currency-switch" role="group" aria-label="Choose currency">
-              <button type="button" class="curr-btn active" data-curr="RON">🇷🇴 RON</button>
-              <button type="button" class="curr-btn" data-curr="EUR">🇪🇺 EUR (€)</button>
-              <button type="button" class="curr-btn" data-curr="USD">🇺🇸 USD ($)</button>
-            </div>
-            <div class="billing-cycle-switch" role="group" aria-label="Billing interval">
-              <button type="button" class="cycle-btn" data-cycle="weekly" data-t="appExtra.cycleWeekly">Săptămânal</button>
-              <button type="button" class="cycle-btn" data-cycle="monthly" data-t="appExtra.cycleMonthly">Lunar</button>
-              <button type="button" class="cycle-btn active" data-cycle="annual" data-t="appExtra.cycleAnnual">Anual (2 luni gratis)</button>
-            </div>
-            <div id="supporterActivePill" class="eyebrow" style="display:none;background:var(--sage-soft);color:var(--sage);">✓ Abonament Activ</div>
-          </div>
-
-          <div class="grid-2 web-only-billing" id="supporterPricingGrid" style="align-items:stretch;">
-            <div class="card card-cream">
-              <h3 id="freeTierTitle">Acces Deschis</h3>
-              <div class="price-big" id="freeTierPrice">0 lei</div>
-              <div id="freeTierCadence" style="font-size:0.82rem;color:var(--muted);font-weight:600;">Gratuit mereu · Fără reclame</div>
-              <ul class="check-list" id="freeTierList">
-                <li>Reflecția &amp; versetul zilnic al lui Constantin</li>
-                <li>Toată biblioteca de Biblie, Doctrine, Întrebări Tabu &amp; Quiz</li>
-                <li>Planuri ghidate &amp; Jurnal spiritual privat</li>
-                <li>Bibliotecă gratuită</li>
-              </ul>
-            </div>
-
-            <div class="price-card-featured">
-              <span class="eyebrow eyebrow-dark" id="proTierBadge">CORECT &amp; ACCESIBIL</span>
-              <h3 id="proTierTitle" style="color:#fff;margin-top:10px;">Susținător "Not your bible chat"</h3>
-              <div class="price-big" id="proPriceBig">200 lei / an</div>
-              <div id="proPriceSub" style="font-size:0.84rem;color:rgba(255,255,255,0.78);">Fără contract · Anulezi cu 1 clic oricând</div>
-              <ul class="check-list" id="proTierList">
-                <li>Conversații AI 24/7 nelimitate cu vocea și conținutul lui Constantin</li>
-                <li>Toate modurile: Counseling (20+ ani), Autoironie &amp; Stand-up teologic</li>
-                <li>Acces complet la toate planurile ghidate și până la 100 de mesaje AI pe zi</li>
-                <li>Acoperă costurile serverelor AI și ține comunitatea gratuită pentru toți</li>
-              </ul>
-              <button type="button" class="btn btn-gold" id="btnSubscribeNow" style="width:100%;padding:13px;">Activează cu 200 lei / an →</button>
-              <div class="status-note" id="subscribeStatus" style="color:var(--gold);"></div>
-            </div>
           </div>
 
           <!-- Real Strengths of "Not your bible chat" (Web Only) -->
@@ -1247,26 +1201,14 @@
             </div>
 
             <div class="card">
-              <h3 id="localSetTitle" style="font-size:1.1rem;margin-bottom:8px;">⚙️ Setări locale Chat &amp; AI</h3>
-              <div class="field">
-                <label for="aiModeSelect" id="lblAiMode">Mod motor răspunsuri</label>
-                <select id="aiModeSelect">
-                  <option value="hybrid" id="aiOptHybrid">Hibrid (Conținut Constantin + AI Live)</option>
-                  <option value="ai" id="aiOptAi">Prioritate AI Live (/api/chat)</option>
-                  <option value="offline" id="aiOptOffline">100% Offline Instant</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="geminiKeyInput" id="lblGeminiKey">Cheie proprie Gemini (opțional, salvată local)</label>
-                <input type="password" id="geminiKeyInput" placeholder="AIza... (lasă gol pentru /api/chat)" />
-              </div>
+              <h3 id="localSetTitle" style="font-size:1.1rem;margin-bottom:8px;">⚙️ Local preferences</h3>
+              <p style="font-size:0.84rem;color:var(--muted);margin-bottom:10px;">Local reflection library only — messages stay on your device. No AI backend, no API keys, no subscriptions.</p>
               <div style="display:flex;gap:8px;flex-wrap:wrap;">
-                <button type="button" class="btn btn-dark btn-sm" id="btnSaveSettings">Salvează</button>
                 <button type="button" class="btn btn-outline btn-sm" id="btnBackupExport">Backup (.json)</button>
-                <button type="button" class="btn btn-outline btn-sm" id="btnBackupImport">Importă backup</button>
+                <button type="button" class="btn btn-outline btn-sm" id="btnBackupImport">Import backup</button>
                 <input type="file" id="backupFileInput" accept="application/json" style="display:none;" />
-                <button type="button" class="btn btn-danger btn-sm" id="btnClearChat">Șterge istoricul chat</button>
-                <button type="button" class="btn btn-outline btn-sm" id="btnResetAllData">Șterge toate datele locale</button>
+                <button type="button" class="btn btn-danger btn-sm" id="btnClearChat">Clear chat history</button>
+                <button type="button" class="btn btn-outline btn-sm" id="btnResetAllData">Erase all local data</button>
               </div>
               <div class="status-note" id="settingsStatus"></div>
             </div>
