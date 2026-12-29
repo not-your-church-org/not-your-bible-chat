@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Library & Guides — "Not your bible chat"</title>
-  <meta name="description" content="Short, grounded guides and biblical reflections." />
+  <meta name="description" content="Short, grounded guides and reflections written by Constantin Ziegler." />
   <link rel="stylesheet" href="../brand-tokens.css" />
   <link rel="stylesheet" href="../landing.css" />
   <style>
@@ -53,19 +53,17 @@
       font-weight: 600;
       padding-bottom: 2px;
     }
-    .mp-nav a:hover {
-      color: #f5b942;
-    }
+    .mp-nav a:hover { color: #f5b942; }
     .mp-hero {
       background:
         linear-gradient(125deg, rgba(15, 27, 42, 0.94) 0%, rgba(28, 49, 71, 0.88) 100%),
         url("../img/editorial/library.webp") center / cover no-repeat;
       color: #fffdf7;
-      padding: 46px 20px;
+      padding: 52px 20px;
       text-align: center;
     }
     .mp-hero h1 {
-      margin: 0 0 8px;
+      margin: 0 0 10px;
       font-family: Georgia, serif;
       font-size: clamp(1.9rem, 4vw, 2.7rem);
       color: #fffdf7;
@@ -74,39 +72,76 @@
       margin: 0 auto;
       max-width: 660px;
       color: rgba(255, 253, 247, 0.90);
+      font-size: 1.05rem;
     }
-    /* High contrast inside dark Lenses band */
-    .tbc-lenses-band {
-      background: linear-gradient(145deg, rgba(15, 27, 42, 0.95) 0%, rgba(22, 39, 58, 0.92) 100%) !important;
-      color: #fffdf7 !important;
-      padding: 56px 20px !important;
+    .mp-main {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
     }
-    .tbc-lenses-band h1,
-    .tbc-lenses-band h2,
-    .tbc-lenses-band h3,
-    .tbc-lenses-band p,
-    .tbc-lenses-band li,
-    .tbc-lenses-band .tbc-sub {
-      color: #fffdf7 !important;
+    .mp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
     }
-    .tbc-lenses-band .tbc-h2 span,
-    .tbc-lenses-band em {
-      color: #f5b942 !important;
+    .mp-card {
+      background: rgba(255, 253, 249, 0.97);
+      border: 1px solid #ddd6ca;
+      border-radius: 14px;
+      padding: 26px 28px;
+      color: #182026;
+      box-shadow: 0 8px 24px -16px rgba(15, 27, 42, 0.16);
     }
-    .tbc-lenses-band .tbc-pill {
-      background: rgba(255, 253, 247, 0.92) !important;
-      color: #0f1b2a !important;
+    .mp-card h2, .mp-card h3 {
+      font-family: Georgia, serif;
+      margin: 0 0 10px;
+      color: #0f1b2a;
     }
-    /* High contrast on light sections & cards */
-    .tbc-sec {
-      background: transparent !important;
-      padding: 48px 20px !important;
+    .mp-card p, .mp-card li {
+      color: #334155;
+      line-height: 1.65;
     }
-    .tbc-qa-acc,
-    .tbc-card,
-    .tbc-feat-card {
-      background: rgba(255, 253, 249, 0.97) !important;
-      color: #182026 !important;
+    .mp-tag {
+      display: inline-block;
+      background: #f4eedb;
+      color: #6b4e16;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .mp-btn {
+      display: inline-block;
+      margin-top: 14px;
+      background: #0f1b2a;
+      color: #fffdf7;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 11px 18px;
+      border-radius: 999px;
+    }
+    .mp-btn:hover { opacity: 0.9; }
+    .mp-qa {
+      background: rgba(255, 253, 249, 0.97);
+      border: 1px solid #ddd6ca;
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin-bottom: 14px;
+    }
+    .mp-qa summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: #0f1b2a;
+      font-size: 1.02rem;
+    }
+    .mp-qa p {
+      margin: 12px 0 0;
+      color: #334155;
+      line-height: 1.65;
     }
     .mp-footer {
       background: #0f1b2a;
@@ -114,7 +149,6 @@
       text-align: center;
       padding: 24px 20px;
       font-size: 0.86rem;
-      margin-top: 32px;
     }
     .mp-footer a {
       color: #f5b942;
@@ -141,68 +175,32 @@
   </header>
   <div class="mp-hero">
     <h1>Library & Guides</h1>
-    <p>Short, grounded guides and biblical reflections.</p>
+    <p>Short, grounded guides and reflections written by Constantin Ziegler.</p>
   </div>
-  <main>
-    <section class="tbc-sec tbc-sec-warm" id="tbcLessons">
-      <div class="tbc-wrap">
-        <div class="tbc-sec-head" style="margin-bottom:28px;">
-          <span class="tbc-eyebrow" id="tbc_libEyebrow">Biblioteca editorială</span>
-          <h2 class="tbc-h2" id="tbc_lessonsTitle">Ghiduri sincere, scurte și fără clișee</h2>
-          <p class="tbc-sub" id="tbc_lessonsSub">Articole scrise de Constantin Ziegler pentru întrebările pe care instituțiile religioase le ocolesc de obicei.</p>
-        </div>
-
-        <div class="tbc-lib-filters" id="tbcLibFilters" role="tablist" aria-label="Library categories"></div>
-        <div class="tbc-lib-grid" id="tbcCarouselGrid"></div>
-
-        <div style="text-align:center;margin-top:26px;">
-          <button type="button" class="tbc-btn-gold" data-enter-app data-jump-tab="explore" id="tbc_lessonsBtn">Deschide biblioteca completă în App →</button>
-        </div>
-
-        <!-- Compact Founder Video + Expandable Popular Community Q&A -->
-        <div class="tbc-story-split" id="tbcQa">
-          <div class="tbc-video-card">
-            <span class="tbc-eyebrow" style="margin-bottom:10px;" id="tbc_videoTag">De ce există această aplicație</span>
-            <h3 style="font-family:var(--font-serif);font-size:1.3rem;margin:0 0 8px;" id="tbc_missionTitle">Misiunea noastră — fără spectacol</h3>
-            <p style="font-size:0.88rem;color:var(--tbc-muted);margin:0 0 14px;line-height:1.55;" id="tbc_missionSub">Pentru oamenii care încă mai caută sens și adevăr, dar s-au săturat de predici rigide.</p>
-            <img class="tbc-mission-cover" src="og-cover.jpg" alt="Not your bible chat" width="1200" height="630" loading="lazy" decoding="async" />
-          </div>
-
-          <div>
-            <h3 style="font-family:var(--font-serif);font-size:1.45rem;margin:0 0 6px;" id="tbc_qaTitle">Întrebări populare din comunitate</h3>
-            <p style="font-size:0.9rem;color:var(--tbc-muted);margin:0 0 16px;" id="tbc_qaSub">Răspunsuri directe — deschide oricare pentru ghidul complet.</p>
-            <div class="tbc-qa-compact">
-              <details class="tbc-qa-acc" open>
-                <summary data-t="qa.q1">Poți să-L iubești pe Isus și totuși să fii epuizat de biserică?</summary>
-                <p data-t="qa.a1">Da. A pune la îndoială un sistem rigid sau o cultură a vinovăției nu înseamnă că ai renunțat la adevăr, la compasiune sau la sens.</p>
-                <a href="../ghid/church-hurt.html" class="tbc-read-more" data-t="qa.readMore">Citește ghidul complet →</a>
-              </details>
-              <details class="tbc-qa-acc">
-                <summary data-t="qa.q2">De ce pare uneori că Dumnezeu este pe modul „Nu deranja”?</summary>
-                <p data-t="qa.a2">Dacă dovada ar fi la fel de copleșitoare ca gravitația, credința ar deveni un reflex de frică, nu o relație liberă.</p>
-                <a href="../ghid/cand-dumnezeu-tace.html" class="tbc-read-more" data-t="qa.readMore">Citește ghidul complet →</a>
-              </details>
-              <details class="tbc-qa-acc">
-                <summary data-t="qa.q3">Este îndoiala un păcat sau dovada că mintea mea funcționează?</summary>
-                <p data-t="qa.a3">De la Toma la Psalmi, Scriptura păstrează necosmetizat strigătul celor care pun întrebări grele. Îndoiala onestă nu e un defect.</p>
-                <a href="../ghid/indoiala-si-credinta.html" class="tbc-read-more" data-t="qa.readMore">Citește ghidul complet →</a>
-              </details>
-              <details class="tbc-qa-acc">
-                <summary data-t="qa.q4">Dacă iert pe cineva, trebuie să accept abuzul din nou?</summary>
-                <p data-t="qa.a4">Nu. Iertarea eliberează inima ta de ranchiună, dar limitele sănătoase și responsabilitatea rămân esențiale.</p>
-                <a href="../ghid/iertare-fara-vinovatie.html" class="tbc-read-more" data-t="qa.readMore">Citește ghidul complet →</a>
-              </details>
-              <details class="tbc-qa-acc">
-                <summary data-t="qa.q5">Ce fac când mă cuprinde anxietatea la 2 noaptea?</summary>
-                <p data-t="qa.a5">Nu ai nevoie de clișee — ai nevoie să încetinești respirația 60 de secunde, să lași jos grijile de mâine și să citești un cuvânt calm.</p>
-                <a href="../ghid/anxietate-si-pace.html" class="tbc-read-more" data-t="qa.readMore">Citește ghidul complet →</a>
-              </details>
-            </div>
-          </div>
-        </div>
+  <main class="mp-main">
+    <div class="mp-grid">
+      <div class="mp-card">
+        <span class="mp-tag">Church-Hurt</span>
+        <h3>Healing from church hurt</h3>
+        <p>Exhaustion with rigid institutions is not the failure of your faith.</p>
+        <a class="mp-btn" href="../ghid/church-hurt.html">Read guide &rarr;</a>
       </div>
-    </section>
-
+      <div class="mp-card">
+        <span class="mp-tag">Grief &amp; Loss</span>
+        <h3>When words run out</h3>
+        <p>Walking through sorrow without painful platitudes.</p>
+        <a class="mp-btn" href="../ghid/doliu-si-pierdere.html">Read guide &rarr;</a>
+      </div>
+      <div class="mp-card">
+        <span class="mp-tag">Boundaries &amp; Grace</span>
+        <h3>Forgiveness without toxic guilt</h3>
+        <p>The vital difference between releasing bitterness and welcoming abuse back.</p>
+        <a class="mp-btn" href="../ghid/iertare-fara-vinovatie.html">Read guide &rarr;</a>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:28px;">
+      <a class="mp-btn" href="../articles/">Browse all articles &rarr;</a>
+    </div>
   </main>
   <footer class="mp-footer">
     <div>&copy; 2026 "Not your bible chat" &middot; Constantin Ziegler</div>

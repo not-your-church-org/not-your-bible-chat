@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Topic Lenses — "Not your bible chat"</title>
-  <meta name="description" content="Explore hard questions through honesty, curiosity, and peace." />
+  <meta name="description" content="Explore any hard question through lenses of honesty and peace." />
   <link rel="stylesheet" href="../brand-tokens.css" />
   <link rel="stylesheet" href="../landing.css" />
   <style>
@@ -53,19 +53,17 @@
       font-weight: 600;
       padding-bottom: 2px;
     }
-    .mp-nav a:hover {
-      color: #f5b942;
-    }
+    .mp-nav a:hover { color: #f5b942; }
     .mp-hero {
       background:
         linear-gradient(125deg, rgba(15, 27, 42, 0.94) 0%, rgba(28, 49, 71, 0.88) 100%),
         url("../img/editorial/library.webp") center / cover no-repeat;
       color: #fffdf7;
-      padding: 46px 20px;
+      padding: 52px 20px;
       text-align: center;
     }
     .mp-hero h1 {
-      margin: 0 0 8px;
+      margin: 0 0 10px;
       font-family: Georgia, serif;
       font-size: clamp(1.9rem, 4vw, 2.7rem);
       color: #fffdf7;
@@ -74,39 +72,76 @@
       margin: 0 auto;
       max-width: 660px;
       color: rgba(255, 253, 247, 0.90);
+      font-size: 1.05rem;
     }
-    /* High contrast inside dark Lenses band */
-    .tbc-lenses-band {
-      background: linear-gradient(145deg, rgba(15, 27, 42, 0.95) 0%, rgba(22, 39, 58, 0.92) 100%) !important;
-      color: #fffdf7 !important;
-      padding: 56px 20px !important;
+    .mp-main {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
     }
-    .tbc-lenses-band h1,
-    .tbc-lenses-band h2,
-    .tbc-lenses-band h3,
-    .tbc-lenses-band p,
-    .tbc-lenses-band li,
-    .tbc-lenses-band .tbc-sub {
-      color: #fffdf7 !important;
+    .mp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
     }
-    .tbc-lenses-band .tbc-h2 span,
-    .tbc-lenses-band em {
-      color: #f5b942 !important;
+    .mp-card {
+      background: rgba(255, 253, 249, 0.97);
+      border: 1px solid #ddd6ca;
+      border-radius: 14px;
+      padding: 26px 28px;
+      color: #182026;
+      box-shadow: 0 8px 24px -16px rgba(15, 27, 42, 0.16);
     }
-    .tbc-lenses-band .tbc-pill {
-      background: rgba(255, 253, 247, 0.92) !important;
-      color: #0f1b2a !important;
+    .mp-card h2, .mp-card h3 {
+      font-family: Georgia, serif;
+      margin: 0 0 10px;
+      color: #0f1b2a;
     }
-    /* High contrast on light sections & cards */
-    .tbc-sec {
-      background: transparent !important;
-      padding: 48px 20px !important;
+    .mp-card p, .mp-card li {
+      color: #334155;
+      line-height: 1.65;
     }
-    .tbc-qa-acc,
-    .tbc-card,
-    .tbc-feat-card {
-      background: rgba(255, 253, 249, 0.97) !important;
-      color: #182026 !important;
+    .mp-tag {
+      display: inline-block;
+      background: #f4eedb;
+      color: #6b4e16;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .mp-btn {
+      display: inline-block;
+      margin-top: 14px;
+      background: #0f1b2a;
+      color: #fffdf7;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 11px 18px;
+      border-radius: 999px;
+    }
+    .mp-btn:hover { opacity: 0.9; }
+    .mp-qa {
+      background: rgba(255, 253, 249, 0.97);
+      border: 1px solid #ddd6ca;
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin-bottom: 14px;
+    }
+    .mp-qa summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: #0f1b2a;
+      font-size: 1.02rem;
+    }
+    .mp-qa p {
+      margin: 12px 0 0;
+      color: #334155;
+      line-height: 1.65;
     }
     .mp-footer {
       background: #0f1b2a;
@@ -114,7 +149,6 @@
       text-align: center;
       padding: 24px 20px;
       font-size: 0.86rem;
-      margin-top: 32px;
     }
     .mp-footer a {
       color: #f5b942;
@@ -141,33 +175,35 @@
   </header>
   <div class="mp-hero">
     <h1>Topic Lenses</h1>
-    <p>Explore hard questions through honesty, curiosity, and peace.</p>
+    <p>Explore any hard question through lenses of honesty and peace.</p>
   </div>
-  <main>
-    <section class="tbc-lenses-band" id="tbcLenses">
-      <div class="tbc-wrap">
-        <div class="tbc-sec-head" style="margin-bottom:32px;">
-          <span class="tbc-eyebrow" id="tbc_lensEyebrow">Experiențe pe teme reale</span>
-          <h2 class="tbc-h2" id="tbc_lensTitle">Explore any topic through <span class="accent">lenses of honesty and peace</span></h2>
-          <p class="tbc-sub" id="tbc_lensSub">Choose a topic lens, discover the anchor verse, and open an honest conversation on your question.</p>
-        </div>
-
-        <div class="tbc-lens-tabs" id="tbcLensTabs" role="tablist"></div>
-
-        <div class="tbc-lens-stage">
-          <div class="tbc-lens-verse-card">
-            <div>
-              <div style="font-size:0.72rem;font-weight:800;color:#fbbf24;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:12px;" id="tbcLensBadge">"Not your bible chat" · Lentilă activă</div>
-              <div id="tbcLensVerse" class="tbc-lens-verse-text"></div>
-            </div>
-            <button type="button" class="tbc-btn-gold" style="width:100%;padding:13px 18px;" data-open-onboarding data-t="lensPhoneCta">Open this topic in Chat →</button>
-          </div>
-
-          <div class="tbc-lens-bubbles" id="tbcLensBubbles"></div>
-        </div>
+  <main class="mp-main">
+    <div class="mp-grid">
+      <div class="mp-card">
+        <span class="mp-tag">Church Hurt</span>
+        <h3>Keeping your soul whole</h3>
+        <p>Why exhaustion with religious institutions is not the failure of your faith.</p>
+        <a class="mp-btn" href="../ghid/church-hurt.html">Read guide &rarr;</a>
       </div>
-    </section>
-
+      <div class="mp-card">
+        <span class="mp-tag">Anxiety &amp; Peace</span>
+        <h3>Calm at 2 a.m.</h3>
+        <p>Guided breathing, Matthew 11:28, and simple steps when your mind won't stop.</p>
+        <a class="mp-btn" href="../ghid/anxietate-si-pace.html">Read guide &rarr;</a>
+      </div>
+      <div class="mp-card">
+        <span class="mp-tag">Hard Questions</span>
+        <h3>When God feels silent</h3>
+        <p>Why silence isn't abandonment and what Scripture says about honest faith.</p>
+        <a class="mp-btn" href="../ghid/cand-dumnezeu-tace.html">Read guide &rarr;</a>
+      </div>
+      <div class="mp-card">
+        <span class="mp-tag">Doubt</span>
+        <h3>Honest faith without masks</h3>
+        <p>Why doubt is proof your mind is still awake and how biblical figures asked hard questions.</p>
+        <a class="mp-btn" href="../ghid/indoiala-si-credinta.html">Read guide &rarr;</a>
+      </div>
+    </div>
   </main>
   <footer class="mp-footer">
     <div>&copy; 2026 "Not your bible chat" &middot; Constantin Ziegler</div>

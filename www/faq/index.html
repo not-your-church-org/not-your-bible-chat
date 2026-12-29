@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Frequently Asked Questions — "Not your bible chat"</title>
-  <meta name="description" content="Quick answers about Not Your Bible Chat." />
+  <meta name="description" content="Straightforward answers about Not Your Bible Chat." />
   <link rel="stylesheet" href="../brand-tokens.css" />
   <link rel="stylesheet" href="../landing.css" />
   <style>
@@ -53,19 +53,17 @@
       font-weight: 600;
       padding-bottom: 2px;
     }
-    .mp-nav a:hover {
-      color: #f5b942;
-    }
+    .mp-nav a:hover { color: #f5b942; }
     .mp-hero {
       background:
         linear-gradient(125deg, rgba(15, 27, 42, 0.94) 0%, rgba(28, 49, 71, 0.88) 100%),
         url("../img/editorial/library.webp") center / cover no-repeat;
       color: #fffdf7;
-      padding: 46px 20px;
+      padding: 52px 20px;
       text-align: center;
     }
     .mp-hero h1 {
-      margin: 0 0 8px;
+      margin: 0 0 10px;
       font-family: Georgia, serif;
       font-size: clamp(1.9rem, 4vw, 2.7rem);
       color: #fffdf7;
@@ -74,39 +72,76 @@
       margin: 0 auto;
       max-width: 660px;
       color: rgba(255, 253, 247, 0.90);
+      font-size: 1.05rem;
     }
-    /* High contrast inside dark Lenses band */
-    .tbc-lenses-band {
-      background: linear-gradient(145deg, rgba(15, 27, 42, 0.95) 0%, rgba(22, 39, 58, 0.92) 100%) !important;
-      color: #fffdf7 !important;
-      padding: 56px 20px !important;
+    .mp-main {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
     }
-    .tbc-lenses-band h1,
-    .tbc-lenses-band h2,
-    .tbc-lenses-band h3,
-    .tbc-lenses-band p,
-    .tbc-lenses-band li,
-    .tbc-lenses-band .tbc-sub {
-      color: #fffdf7 !important;
+    .mp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
     }
-    .tbc-lenses-band .tbc-h2 span,
-    .tbc-lenses-band em {
-      color: #f5b942 !important;
+    .mp-card {
+      background: rgba(255, 253, 249, 0.97);
+      border: 1px solid #ddd6ca;
+      border-radius: 14px;
+      padding: 26px 28px;
+      color: #182026;
+      box-shadow: 0 8px 24px -16px rgba(15, 27, 42, 0.16);
     }
-    .tbc-lenses-band .tbc-pill {
-      background: rgba(255, 253, 247, 0.92) !important;
-      color: #0f1b2a !important;
+    .mp-card h2, .mp-card h3 {
+      font-family: Georgia, serif;
+      margin: 0 0 10px;
+      color: #0f1b2a;
     }
-    /* High contrast on light sections & cards */
-    .tbc-sec {
-      background: transparent !important;
-      padding: 48px 20px !important;
+    .mp-card p, .mp-card li {
+      color: #334155;
+      line-height: 1.65;
     }
-    .tbc-qa-acc,
-    .tbc-card,
-    .tbc-feat-card {
-      background: rgba(255, 253, 249, 0.97) !important;
-      color: #182026 !important;
+    .mp-tag {
+      display: inline-block;
+      background: #f4eedb;
+      color: #6b4e16;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .mp-btn {
+      display: inline-block;
+      margin-top: 14px;
+      background: #0f1b2a;
+      color: #fffdf7;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 11px 18px;
+      border-radius: 999px;
+    }
+    .mp-btn:hover { opacity: 0.9; }
+    .mp-qa {
+      background: rgba(255, 253, 249, 0.97);
+      border: 1px solid #ddd6ca;
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin-bottom: 14px;
+    }
+    .mp-qa summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: #0f1b2a;
+      font-size: 1.02rem;
+    }
+    .mp-qa p {
+      margin: 12px 0 0;
+      color: #334155;
+      line-height: 1.65;
     }
     .mp-footer {
       background: #0f1b2a;
@@ -114,7 +149,6 @@
       text-align: center;
       padding: 24px 20px;
       font-size: 0.86rem;
-      margin-top: 32px;
     }
     .mp-footer a {
       color: #f5b942;
@@ -141,52 +175,25 @@
   </header>
   <div class="mp-hero">
     <h1>Frequently Asked Questions</h1>
-    <p>Quick answers about Not Your Bible Chat.</p>
+    <p>Straightforward answers about Not Your Bible Chat.</p>
   </div>
-  <main>
-    <section class="tbc-sec" id="tbcFaq">
-      <div class="tbc-wrap">
-        <div class="tbc-sec-head" style="margin-bottom:32px;">
-          <h2 class="tbc-h2" id="tbc_faqTitle">Frequently Asked Questions</h2>
-        </div>
-        <div class="tbc-faq-list">
-          <details class="tbc-qa-acc" open>
-            <summary data-t="faq.q1">How is "Not your bible chat" different from typical Bible apps?</summary>
-            <p data-t-html="faq.a1Html">Aplicațiile mari de Bible Chat sunt construite de studiouri comerciale cu un ton standard. "Not your bible chat" este creat direct de <strong>Constantin Ziegler</strong> (M.A. Teologie, Friedensau · 20+ ani de consiliere), cu loc real pentru îndoială, umor sănătos, zero vinovăție și legătură autentică cu comunitatea umană <a href="https://not-your-church-org.github.io/not-your-church-en/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">"Not Your Church"</a>.</p>
-          </details>
-          <details class="tbc-qa-acc">
-            <summary data-t="faq.q2">Is it free to use?</summary>
-            <p data-t="faq.a2">Yes! The daily reflection, mood verses, core library, Bible quiz, 60-second breath exercise, and private journal are free with zero ads.</p>
-          </details>
-          <details class="tbc-qa-acc">
-            <summary data-t="faq.q3">Is everything free right now?</summary>
-            <p data-t="faq.a3">Yes! Everything is free, with no card required and zero ads.</p>
-          </details>
-          <details class="tbc-qa-acc">
-            <summary data-t="faq.q4">Does it work on iPhone, Android, and desktop?</summary>
-            <p data-t="faq.a4">Yes — it runs right in the browser on any device and can be added to your phone's home screen (PWA).</p>
-          </details>
-          <details class="tbc-qa-acc">
-            <summary data-t="faq.q5">Is this a substitute for therapy or medical care?</summary>
-            <p data-t="faq.a5">No. "Not your bible chat" offers spiritual reflection and biblical context — not medical diagnosis or psychotherapy. In a crisis, call 988 (US/Canada) or 112 (EU).</p>
-          </details>
-        </div>
-
-        <div style="margin-top:52px;">
-          <div class="tbc-news-card">
-            <h2 class="tbc-h2" id="tbc_newsTitle">Primește zilnic 1 gând sincer de 2 minute pe email</h2>
-            <p class="tbc-sub" id="tbc_newsSub">Gratuit, fără spam. Include ghidul nostru de 7 zile pentru liniște fără vinovăție.</p>
-            <form class="tbc-news-form" id="tbcNewsForm" novalidate>
-              <input type="email" id="tbcNewsEmail" required placeholder="adresa.ta@email.ro" aria-label="Email" />
-              <button type="submit" class="tbc-btn-gold" id="tbc_newsBtn">✉ Abonează-te</button>
-            </form>
-            <div id="tbcNewsStatus" style="font-size:0.84rem;font-weight:700;min-height:1.2em;margin-top:8px;"></div>
-            <p id="tbc_newsNote" style="font-size:0.78rem;color:#94a3b8;margin-top:4px;">*Te poți dezabona oricând cu 1 clic.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
+  <main class="mp-main">
+    <details class="mp-qa" open>
+      <summary>How is "Not your bible chat" different from typical Bible apps?</summary>
+      <p>It is created directly by Constantin Ziegler (M.A. Theology, Friedensau &middot; 20+ years of pastoral conversations), with room for doubt, warm humor, zero guilt, and real connection to Not Your Church.</p>
+    </details>
+    <details class="mp-qa">
+      <summary>Is it free to use?</summary>
+      <p>Yes. Daily reflections, mood verses, the core library, the Bible quiz, the 60-second breath exercise, and your private journal are free with zero ads.</p>
+    </details>
+    <details class="mp-qa">
+      <summary>Does it work on iPhone, Android, and desktop?</summary>
+      <p>Yes. It runs right in your browser on any device and can be added to your phone's home screen.</p>
+    </details>
+    <details class="mp-qa">
+      <summary>Is this a substitute for therapy or medical care?</summary>
+      <p>No. "Not your bible chat" offers spiritual reflection and biblical context — not medical diagnosis or psychotherapy. In an emergency, call 911 (US/Canada) or 112 (EU). For emotional or suicidal crisis support in the US/Canada, call or text 988.</p>
+    </details>
   </main>
   <footer class="mp-footer">
     <div>&copy; 2026 "Not your bible chat" &middot; Constantin Ziegler</div>
