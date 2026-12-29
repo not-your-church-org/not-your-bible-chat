@@ -421,7 +421,7 @@
       heroH1: "Honest answers and daily peace — one tap away.",
       heroSub: "3-minute daily reflections, emotion-based Scripture guides, and a Bible library with zero guilt and zero sermons — shaped by 20+ years of real counseling.",
       laurelMain: "20+ yrs · M.A. Theology",
-      laurelSub: "Constantin Ziegler · EN · RO · DE · Zero ads",
+      laurelSub: "Constantin Ziegler · Zero ads",
       heroCta: "Get started →",
       heroMicro: "No ads. No pressure. No guilt — just honest conversations, available any time.",
       missionTitle: "Our Mission — Without the Performance",
