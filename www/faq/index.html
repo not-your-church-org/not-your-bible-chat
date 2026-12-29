@@ -1,16 +1,18 @@
 <!DOCTYPE html>
-<html lang="ro">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Întrebări frecvente — "Not your bible chat"</title>
-  <meta name="description" content="Răspunsuri scurte despre Not Your Bible Chat." />
+  <title>Frequently Asked Questions — "Not your bible chat"</title>
+  <meta name="description" content="Quick answers about Not Your Bible Chat." />
   <link rel="stylesheet" href="../brand-tokens.css" />
   <link rel="stylesheet" href="../landing.css" />
   <style>
     body {
       margin: 0;
-      background: #f6f3ed;
+      background:
+        linear-gradient(180deg, rgba(248, 244, 236, 0.90) 0%, rgba(242, 236, 224, 0.86) 100%),
+        url("../img/editorial/sunrise.webp") center / cover no-repeat fixed;
       color: #182026;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
@@ -18,7 +20,7 @@
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(15, 27, 42, 0.96);
+      background: rgba(15, 27, 42, 0.97);
       border-bottom: 1px solid rgba(255, 255, 255, 0.12);
       padding: 14px 20px;
     }
@@ -45,7 +47,7 @@
       align-items: center;
     }
     .mp-nav a {
-      color: rgba(255, 253, 247, 0.88);
+      color: rgba(255, 253, 247, 0.90);
       text-decoration: none;
       font-size: 0.9rem;
       font-weight: 600;
@@ -55,7 +57,9 @@
       color: #f5b942;
     }
     .mp-hero {
-      background: linear-gradient(125deg, #0f1b2a 0%, #1c3147 100%);
+      background:
+        linear-gradient(125deg, rgba(15, 27, 42, 0.94) 0%, rgba(28, 49, 71, 0.88) 100%),
+        url("../img/editorial/library.webp") center / cover no-repeat;
       color: #fffdf7;
       padding: 46px 20px;
       text-align: center;
@@ -69,18 +73,44 @@
     .mp-hero p {
       margin: 0 auto;
       max-width: 660px;
-      color: rgba(255, 253, 247, 0.88);
+      color: rgba(255, 253, 247, 0.90);
     }
+    /* High contrast inside dark Lenses band */
     .tbc-lenses-band {
-      background: #101f30;
-      color: #fffdf7;
+      background: linear-gradient(145deg, rgba(15, 27, 42, 0.95) 0%, rgba(22, 39, 58, 0.92) 100%) !important;
+      color: #fffdf7 !important;
+      padding: 56px 20px !important;
     }
-    .tbc-lenses-band h2, .tbc-lenses-band h3, .tbc-lenses-band p {
-      color: #fffdf7;
+    .tbc-lenses-band h1,
+    .tbc-lenses-band h2,
+    .tbc-lenses-band h3,
+    .tbc-lenses-band p,
+    .tbc-lenses-band li,
+    .tbc-lenses-band .tbc-sub {
+      color: #fffdf7 !important;
+    }
+    .tbc-lenses-band .tbc-h2 span,
+    .tbc-lenses-band em {
+      color: #f5b942 !important;
+    }
+    .tbc-lenses-band .tbc-pill {
+      background: rgba(255, 253, 247, 0.92) !important;
+      color: #0f1b2a !important;
+    }
+    /* High contrast on light sections & cards */
+    .tbc-sec {
+      background: transparent !important;
+      padding: 48px 20px !important;
+    }
+    .tbc-qa-acc,
+    .tbc-card,
+    .tbc-feat-card {
+      background: rgba(255, 253, 249, 0.97) !important;
+      color: #182026 !important;
     }
     .mp-footer {
       background: #0f1b2a;
-      color: rgba(255, 253, 247, 0.82);
+      color: rgba(255, 253, 247, 0.85);
       text-align: center;
       padding: 24px 20px;
       font-size: 0.86rem;
@@ -97,48 +127,48 @@
   <header class="mp-header">
     <div class="mp-header-inner">
       <a href="../" class="mp-brand">"Not your bible chat"</a>
-      <nav class="mp-nav" aria-label="Secțiuni">
-        <a href="../">Acasă</a>
-<a href="../functii/">Funcții</a>
-<a href="../lentile/">Lentile</a>
-<a href="../biblioteca/">Bibliotecă</a>
-<a href="../articles/">Articole</a>
-<a href="../questions/">Întrebări</a>
+      <nav class="mp-nav" aria-label="Sections">
+        <a href="../">Home</a>
+<a href="../functii/">Features</a>
+<a href="../lentile/">Lenses</a>
+<a href="../biblioteca/">Library</a>
+<a href="../articles/">Articles</a>
+<a href="../questions/">Questions</a>
 <a href="../podcast/">Podcast</a>
 <a href="../faq/" style="color:#f5b942;border-bottom:2px solid #f5b942;">FAQ</a>
       </nav>
     </div>
   </header>
   <div class="mp-hero">
-    <h1>Întrebări frecvente</h1>
-    <p>Răspunsuri scurte despre Not Your Bible Chat.</p>
+    <h1>Frequently Asked Questions</h1>
+    <p>Quick answers about Not Your Bible Chat.</p>
   </div>
   <main>
     <section class="tbc-sec" id="tbcFaq">
       <div class="tbc-wrap">
         <div class="tbc-sec-head" style="margin-bottom:32px;">
-          <h2 class="tbc-h2" id="tbc_faqTitle">Întrebări frecvente</h2>
+          <h2 class="tbc-h2" id="tbc_faqTitle">Frequently Asked Questions</h2>
         </div>
         <div class="tbc-faq-list">
           <details class="tbc-qa-acc" open>
-            <summary data-t="faq.q1">Cum diferă "Not your bible chat" de aplicațiile clasice de Bible Chat?</summary>
+            <summary data-t="faq.q1">How is "Not your bible chat" different from typical Bible apps?</summary>
             <p data-t-html="faq.a1Html">Aplicațiile mari de Bible Chat sunt construite de studiouri comerciale cu un ton standard. "Not your bible chat" este creat direct de <strong>Constantin Ziegler</strong> (M.A. Teologie, Friedensau · 20+ ani de consiliere), cu loc real pentru îndoială, umor sănătos, zero vinovăție și legătură autentică cu comunitatea umană <a href="https://not-your-church-org.github.io/not-your-church-en/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">"Not Your Church"</a>.</p>
           </details>
           <details class="tbc-qa-acc">
-            <summary data-t="faq.q2">Pot folosi aplicația gratuit?</summary>
-            <p data-t="faq.a2">Da! Reflecția zilei, versetele pe stări, biblioteca de bază, quiz-ul biblic, exercițiul de respirație 60s, jurnalul privat sunt gratuite mereu, fără reclame.</p>
+            <summary data-t="faq.q2">Is it free to use?</summary>
+            <p data-t="faq.a2">Yes! The daily reflection, mood verses, core library, Bible quiz, 60-second breath exercise, and private journal are free with zero ads.</p>
           </details>
           <details class="tbc-qa-acc">
-            <summary data-t="faq.q3">Este totul gratuit acum?</summary>
+            <summary data-t="faq.q3">Is everything free right now?</summary>
             <p data-t="faq.a3">Yes! Everything is free, with no card required and zero ads.</p>
           </details>
           <details class="tbc-qa-acc">
-            <summary data-t="faq.q4">Funcționează pe iPhone, Android și calculator?</summary>
-            <p data-t="faq.a4">Da — funcționează instant în browser pe orice dispozitiv și poate fi instalată pe ecranul principal al telefonului (PWA) exact ca o aplicație nativă, în Română, Engleză și Germană.</p>
+            <summary data-t="faq.q4">Does it work on iPhone, Android, and desktop?</summary>
+            <p data-t="faq.a4">Yes — it runs right in the browser on any device and can be added to your phone's home screen (PWA).</p>
           </details>
           <details class="tbc-qa-acc">
-            <summary data-t="faq.q5">Este aplicația un înlocuitor pentru psihoterapie sau ajutor medical?</summary>
-            <p data-t="faq.a5">Nu. "Not your bible chat" oferă reflecție spirituală, context biblic și sprijin zilnic de orientare — nu diagnostic medical sau psihoterapie. Dacă treci printr-o criză acută, apelează imediat serviciile de urgență: 112 (RO/UE), 988 (SUA/Canada) sau 0800 111 0 111 (Germania).</p>
+            <summary data-t="faq.q5">Is this a substitute for therapy or medical care?</summary>
+            <p data-t="faq.a5">No. "Not your bible chat" offers spiritual reflection and biblical context — not medical diagnosis or psychotherapy. In a crisis, call 988 (US/Canada) or 112 (EU).</p>
           </details>
         </div>
 
@@ -161,9 +191,9 @@
   <footer class="mp-footer">
     <div>&copy; 2026 "Not your bible chat" &middot; Constantin Ziegler</div>
     <div style="margin-top:8px;">
-      <a href="../">Acasă</a>
-      <a href="../privacy.html">Confidențialitate</a>
-      <a href="../terms.html">Termeni</a>
+      <a href="../">Home</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="../terms.html">Terms</a>
     </div>
   </footer>
 </body>
