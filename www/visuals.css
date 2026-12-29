@@ -455,3 +455,37 @@ html.nybc-tabbed .nybc-panel { display: none; }
 html.nybc-tabbed .nybc-panel.nybc-on { display: block; animation: nybcPanelIn .45s cubic-bezier(.2,.7,.2,1) both; }
 @keyframes nybcPanelIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { html.nybc-tabbed .nybc-panel.nybc-on { animation: none; } }
+
+/* Site-wide atmospheric background — open Bible study photo, high-contrast scrim */
+body {
+  position: relative;
+  background-color: #f6f2e9;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(246, 242, 233, 0.89) 0%, rgba(246, 242, 233, 0.85) 55%, rgba(246, 242, 233, 0.91) 100%),
+    url("./img/editorial/bible.webp") center / cover no-repeat;
+}
+body.mode-landing .tbc-hero {
+  background:
+    linear-gradient(90deg, rgba(16, 24, 30, 0.90) 0%, rgba(16, 24, 30, 0.76) 55%, rgba(16, 24, 30, 0.45) 100%),
+    url("./img/editorial/bible.webp") center / cover no-repeat;
+  color: #fffefa;
+}
+body.mode-landing .tbc-hero h1,
+body.mode-landing .tbc-hero .tbc-hero-sub,
+body.mode-landing .tbc-hero p {
+  color: #fffefa;
+}
+@media (max-width: 760px) {
+  body.mode-landing .tbc-hero {
+    background:
+      linear-gradient(180deg, rgba(16, 24, 30, 0.90) 0%, rgba(16, 24, 30, 0.80) 100%),
+      url("./img/editorial/bible.webp") center / cover no-repeat;
+  }
+}
