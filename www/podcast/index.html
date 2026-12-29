@@ -1,1 +1,234 @@
-<!doctype html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Podcast | Not Your Bible Chat</title><style>*{box-sizing:border-box}body{margin:0;background:#faf9f6;color:#26231f;font-family:Inter,system-ui,sans-serif}.nav{position:sticky;top:0;background:#ffffffed;border-bottom:1px solid #eae5dc}.navin{max-width:1080px;margin:auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center}.nav a{color:#28251f;text-decoration:none;font-weight:750}.langs{display:flex;gap:8px}.langs a{font-size:.8rem;border:1px solid #e5dfd4;padding:7px 10px;border-radius:20px}.langs a.active{background:#28251f;color:white}.hero{max-width:900px;margin:45px auto 20px;padding:0 24px}.art{height:190px;border-radius:22px;margin-bottom:28px;background:radial-gradient(circle at 22% 30%,#e9cda6 0 10%,transparent 35%),radial-gradient(circle at 75% 55%,#a7c3c0 0 12%,transparent 38%),linear-gradient(125deg,#243e3a,#987653);position:relative}.art:after{content:"";position:absolute;width:220px;height:220px;border:1px solid #ffffff90;border-radius:50%;left:30%;top:-10px;box-shadow:0 0 0 28px #ffffff12,0 0 0 56px #ffffff0c}.eyebrow{text-transform:uppercase;letter-spacing:.16em;color:#9b7848;font-weight:800;font-size:.72rem}.hero h1{font:700 clamp(2.4rem,6vw,4.2rem)/1.08 Georgia,serif;margin:13px 0}.dek{font-size:1.13rem;line-height:1.75;color:#68635b;max-width:760px}.meta{display:flex;gap:18px;flex-wrap:wrap;color:#777168;font-size:.84rem;margin:20px 0}.content{max-width:760px;margin:auto;padding:10px 24px 80px;font:1.06rem/1.85 Georgia,serif}.content p{margin:0 0 22px}.content h2{font:700 1.65rem Georgia,serif;margin:36px 0 12px}.content a{color:#87612e}.content li{margin:10px 0}.note{padding:18px;border-left:3px solid #b18b56;background:#f1ece3;font: .95rem/1.65 Inter,system-ui,sans-serif}.foot{text-align:center;border-top:1px solid #eae5dc;padding:28px;color:#777}.wrap{max-width:1080px;margin:48px auto;padding:0 24px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e9e3d9;border-radius:18px;overflow:hidden;text-decoration:none;color:inherit}.card .art{height:120px;border-radius:0;margin:0}.card div:last-child{padding:18px}.card h2{font:700 1.2rem Georgia,serif}.card p{color:#706a61;line-height:1.6}.card strong{color:#8a6738}@media(max-width:750px){.grid{grid-template-columns:1fr}.art{height:145px}.hero{margin-top:28px}}</style></head><body><header class="nav"><div class="navin"><a href="../">Not Your Bible Chat</a><nav class="langs"><a href="?lang=ro">RO</a><a href="?lang=de">DE</a><a href="?lang=en">EN</a><a href="../blog/">Blog</a></nav></div></header><main class="wrap"><div class="eyebrow">Not Your Bible Chat · Season One</div><h1 id="heading" style="font:700 clamp(2.5rem,6vw,4rem) Georgia,serif">Primul sezon: întrebări fără măști.</h1><p id="intro" class="dek">Șase episoade pregătite pentru înregistrare.</p><div class="grid" id="grid"></div><p class="note">Episoadele sunt disponibile ca scenarii editoriale în română, germană și engleză. Înregistrările audio vor fi adăugate numai după ce sunt produse.</p></main><script src="../editorial-data.js"></script><script>const L=new URLSearchParams(location.search).get("lang")||"ro",txt={ro:["Primul sezon: întrebări fără măști.","Șase episoade pregătite pentru înregistrare."],en:["Season One: questions without masks.","Six episodes prepared for recording."],de:["Erste Staffel: Fragen ohne Masken.","Sechs Folgen als Manuskript vorbereitet."]}[L]||["Season One","Six episodes"];document.documentElement.lang=L;heading.textContent=txt[0];intro.textContent=txt[1];NYBC_EDITORIAL_DATA.forEach(x=>{const a=document.createElement("a");a.className="card";a.href="episode.html?slug="+x.slug+"&lang="+L;const art=document.createElement("div");art.className="art";const b=document.createElement("div"),h=document.createElement("h2"),p=document.createElement("p");h.textContent=x.podcast[L].title;p.textContent=x.podcast[L].dek;b.append(h,p);a.append(art,b);grid.append(a)});</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Podcast — "Not your bible chat"</title>
+  <meta name="description" content="Season One: six podcast scripts on faith, doubt, and honesty." />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background:
+        linear-gradient(180deg, rgba(248, 244, 236, 0.90) 0%, rgba(242, 236, 224, 0.86) 100%),
+        url("../img/editorial/sunrise.webp") center / cover no-repeat fixed;
+      color: #182026;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .mp-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(15, 27, 42, 0.97);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 14px 20px;
+    }
+    .mp-header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .mp-brand {
+      color: #fffdf7;
+      text-decoration: none;
+      font-family: Georgia, serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .mp-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+    }
+    .mp-nav a {
+      color: rgba(255, 253, 247, 0.90);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding-bottom: 2px;
+    }
+    .mp-nav a:hover,
+    .mp-nav a.active { color: #f5b942; }
+    .mp-nav a.active { border-bottom: 2px solid #f5b942; }
+    .mp-hero {
+      background:
+        linear-gradient(125deg, rgba(15, 27, 42, 0.94) 0%, rgba(28, 49, 71, 0.88) 100%),
+        url("../img/editorial/library.webp") center / cover no-repeat;
+      color: #fffdf7;
+      padding: 52px 20px;
+      text-align: center;
+    }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: #f5b942;
+      font-weight: 700;
+      font-size: 0.76rem;
+      margin-bottom: 10px;
+    }
+    .mp-hero h1 {
+      margin: 0 0 12px;
+      font-family: Georgia, serif;
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      color: #fffdf7;
+    }
+    .mp-hero p {
+      margin: 0 auto;
+      max-width: 660px;
+      color: rgba(255, 253, 247, 0.92);
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 44px 20px 64px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: rgba(255, 253, 249, 0.97);
+      border: 1px solid #ddd6ca;
+      border-radius: 16px;
+      overflow: hidden;
+      text-decoration: none;
+      color: #182026;
+      box-shadow: 0 8px 24px rgba(15, 27, 42, 0.08);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(15, 27, 42, 0.13);
+    }
+    .art {
+      height: 132px;
+      background:
+        radial-gradient(circle at 22% 30%, #e9cda6 0 10%, transparent 38%),
+        radial-gradient(circle at 75% 55%, #a7c3c0 0 12%, transparent 40%),
+        linear-gradient(125deg, #243e3a, #7c5c39);
+      position: relative;
+    }
+    .art::after {
+      content: "";
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      border-radius: 50%;
+      left: 30%;
+      top: -20px;
+      box-shadow: 0 0 0 24px rgba(255, 255, 255, 0.08);
+    }
+    .card-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font: 700 1.25rem/1.3 Georgia, serif;
+      color: #182026;
+    }
+    .card p {
+      margin: 0 0 16px;
+      color: #4b5563;
+      line-height: 1.6;
+      flex: 1;
+    }
+    .card strong {
+      color: #8a5a18;
+      font-size: 0.92rem;
+    }
+    .note {
+      margin-top: 28px;
+      padding: 18px 20px;
+      border-left: 3px solid #b18b56;
+      background: rgba(255, 253, 249, 0.95);
+      border-radius: 0 10px 10px 0;
+      color: #2b313a;
+      font-size: 0.96rem;
+      line-height: 1.6;
+    }
+    .foot {
+      text-align: center;
+      background: rgba(15, 27, 42, 0.97);
+      padding: 24px 20px;
+      color: rgba(255, 253, 247, 0.80);
+      font-size: 0.88rem;
+    }
+    .foot a {
+      color: #f5b942;
+      text-decoration: none;
+      margin: 0 6px;
+    }
+  </style>
+</head>
+<body>
+  <header class="mp-header">
+    <div class="mp-header-inner">
+      <a class="mp-brand" href="../">"Not your bible chat"</a>
+      <nav class="mp-nav" aria-label="Main navigation">
+        <a href="../">Home</a>
+        <a href="../functii/">Features</a>
+        <a href="../lentile/">Lenses</a>
+        <a href="../biblioteca/">Library</a>
+        <a href="../articles/">Articles</a>
+        <a href="../blog/">Blog</a>
+        <a href="../podcast/" class="active">Podcast</a>
+        <a href="../faq/">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="mp-hero">
+    <div class="eyebrow">Not Your Bible Chat · Season One</div>
+    <h1>Season One: questions without masks.</h1>
+    <p>Six episodes prepared for recording.</p>
+  </section>
+
+  <main class="wrap">
+    <div class="grid" id="grid"></div>
+    <p class="note">Episodes are available as editorial scripts in English. Audio recordings will be added once produced.</p>
+  </main>
+
+  <footer class="foot">
+    © 2026 "Not your bible chat" · Constantin Ziegler ·
+    <a href="../privacy.html">Privacy</a> ·
+    <a href="../terms.html">Terms</a>
+  </footer>
+
+  <script src="../editorial-data.js"></script>
+  <script>
+    const grid = document.getElementById("grid");
+    (window.NYBC_EDITORIAL_DATA || []).forEach((x) => {
+      const a = document.createElement("a");
+      a.className = "card";
+      a.href = "episode.html?slug=" + encodeURIComponent(x.slug);
+      const art = document.createElement("div");
+      art.className = "art";
+      const b = document.createElement("div");
+      b.className = "card-body";
+      const h = document.createElement("h2");
+      h.textContent = x.podcast.en.title;
+      const p = document.createElement("p");
+      p.textContent = x.podcast.en.dek;
+      const s = document.createElement("strong");
+      s.textContent = "Read script →";
+      b.append(h, p, s);
+      a.append(art, b);
+      grid.append(a);
+    });
+  </script>
+</body>
+</html>
