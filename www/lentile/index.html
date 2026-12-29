@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lentile Tematice — "Not your bible chat"</title>
+  <meta name="description" content="Patru lentile tematice pentru întrebări dificile, fără vinovăție." />
+  <link rel="stylesheet" href="../brand-tokens.css" />
+  <link rel="stylesheet" href="../landing.css" />
+  <style>
+    body {
+      margin: 0;
+      background: #f6f3ed;
+      color: #182026;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .mp-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(15, 27, 42, 0.96);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 14px 20px;
+    }
+    .mp-header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .mp-brand {
+      color: #fffdf7;
+      text-decoration: none;
+      font-family: Georgia, serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .mp-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+    }
+    .mp-nav a {
+      color: rgba(255, 253, 247, 0.88);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding-bottom: 2px;
+    }
+    .mp-nav a:hover {
+      color: #f5b942;
+    }
+    .mp-hero {
+      background: linear-gradient(125deg, #0f1b2a 0%, #1c3147 100%);
+      color: #fffdf7;
+      padding: 46px 20px;
+      text-align: center;
+    }
+    .mp-hero h1 {
+      margin: 0 0 8px;
+      font-family: Georgia, serif;
+      font-size: clamp(1.9rem, 4vw, 2.7rem);
+      color: #fffdf7;
+    }
+    .mp-hero p {
+      margin: 0 auto;
+      max-width: 660px;
+      color: rgba(255, 253, 247, 0.88);
+    }
+    .tbc-lenses-band {
+      background: #101f30;
+      color: #fffdf7;
+    }
+    .tbc-lenses-band h2, .tbc-lenses-band h3, .tbc-lenses-band p {
+      color: #fffdf7;
+    }
+    .mp-footer {
+      background: #0f1b2a;
+      color: rgba(255, 253, 247, 0.82);
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 0.86rem;
+      margin-top: 32px;
+    }
+    .mp-footer a {
+      color: #f5b942;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="mp-header">
+    <div class="mp-header-inner">
+      <a href="../" class="mp-brand">"Not your bible chat"</a>
+      <nav class="mp-nav" aria-label="Secțiuni">
+        <a href="../">Acasă</a>
+<a href="../functii/">Funcții</a>
+<a href="../lentile/" style="color:#f5b942;border-bottom:2px solid #f5b942;">Lentile</a>
+<a href="../biblioteca/">Bibliotecă</a>
+<a href="../articles/">Articole</a>
+<a href="../questions/">Întrebări</a>
+<a href="../podcast/">Podcast</a>
+<a href="../faq/">FAQ</a>
+      </nav>
+    </div>
+  </header>
+  <div class="mp-hero">
+    <h1>Lentile Tematice</h1>
+    <p>Patru lentile tematice pentru întrebări dificile, fără vinovăție.</p>
+  </div>
+  <main>
+    <section class="tbc-lenses-band" id="tbcLenses">
+      <div class="tbc-wrap">
+        <div class="tbc-sec-head" style="margin-bottom:32px;">
+          <span class="tbc-eyebrow" id="tbc_lensEyebrow">Experiențe pe teme reale</span>
+          <h2 class="tbc-h2" id="tbc_lensTitle">Explorează orice temă prin <span class="accent">lentilele onestității și ale păcii</span></h2>
+          <p class="tbc-sub" id="tbc_lensSub">Alege o lentilă tematică, descoperă versetul ancoră și intră cu 1 clic în conversație direct pe întrebarea ta.</p>
+        </div>
+
+        <div class="tbc-lens-tabs" id="tbcLensTabs" role="tablist"></div>
+
+        <div class="tbc-lens-stage">
+          <div class="tbc-lens-verse-card">
+            <div>
+              <div style="font-size:0.72rem;font-weight:800;color:#fbbf24;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:12px;" id="tbcLensBadge">"Not your bible chat" · Lentilă activă</div>
+              <div id="tbcLensVerse" class="tbc-lens-verse-text"></div>
+            </div>
+            <button type="button" class="tbc-btn-gold" style="width:100%;padding:13px 18px;" data-open-onboarding data-t="lensPhoneCta">Deschide tema în Chat →</button>
+          </div>
+
+          <div class="tbc-lens-bubbles" id="tbcLensBubbles"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="mp-footer">
+    <div>&copy; 2026 "Not your bible chat" &middot; Constantin Ziegler</div>
+    <div style="margin-top:8px;">
+      <a href="../">Acasă</a>
+      <a href="../privacy.html">Confidențialitate</a>
+      <a href="../terms.html">Termeni</a>
+    </div>
+  </footer>
+</body>
+</html>

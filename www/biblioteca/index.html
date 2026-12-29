@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bibliotecă & Ghiduri — "Not your bible chat"</title>
+  <meta name="description" content="Colecția de ghiduri și reflecții biblice." />
+  <link rel="stylesheet" href="../brand-tokens.css" />
+  <link rel="stylesheet" href="../landing.css" />
+  <style>
+    body {
+      margin: 0;
+      background: #f6f3ed;
+      color: #182026;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .mp-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(15, 27, 42, 0.96);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 14px 20px;
+    }
+    .mp-header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .mp-brand {
+      color: #fffdf7;
+      text-decoration: none;
+      font-family: Georgia, serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .mp-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+    }
+    .mp-nav a {
+      color: rgba(255, 253, 247, 0.88);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding-bottom: 2px;
+    }
+    .mp-nav a:hover {
+      color: #f5b942;
+    }
+    .mp-hero {
+      background: linear-gradient(125deg, #0f1b2a 0%, #1c3147 100%);
+      color: #fffdf7;
+      padding: 46px 20px;
+      text-align: center;
+    }
+    .mp-hero h1 {
+      margin: 0 0 8px;
+      font-family: Georgia, serif;
+      font-size: clamp(1.9rem, 4vw, 2.7rem);
+      color: #fffdf7;
+    }
+    .mp-hero p {
+      margin: 0 auto;
+      max-width: 660px;
+      color: rgba(255, 253, 247, 0.88);
+    }
+    .tbc-lenses-band {
+      background: #101f30;
+      color: #fffdf7;
+    }
+    .tbc-lenses-band h2, .tbc-lenses-band h3, .tbc-lenses-band p {
+      color: #fffdf7;
+    }
+    .mp-footer {
+      background: #0f1b2a;
+      color: rgba(255, 253, 247, 0.82);
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 0.86rem;
+      margin-top: 32px;
+    }
+    .mp-footer a {
+      color: #f5b942;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="mp-header">
+    <div class="mp-header-inner">
+      <a href="../" class="mp-brand">"Not your bible chat"</a>
+      <nav class="mp-nav" aria-label="Secțiuni">
+        <a href="../">Acasă</a>
+<a href="../functii/">Funcții</a>
+<a href="../lentile/">Lentile</a>
+<a href="../biblioteca/" style="color:#f5b942;border-bottom:2px solid #f5b942;">Bibliotecă</a>
+<a href="../articles/">Articole</a>
+<a href="../questions/">Întrebări</a>
+<a href="../podcast/">Podcast</a>
+<a href="../faq/">FAQ</a>
+      </nav>
+    </div>
+  </header>
+  <div class="mp-hero">
+    <h1>Bibliotecă & Ghiduri</h1>
+    <p>Colecția de ghiduri și reflecții biblice.</p>
+  </div>
+  <main>
+    <section class="tbc-sec tbc-sec-warm" id="tbcLessons">
+      <div class="tbc-wrap">
+        <div class="tbc-sec-head" style="margin-bottom:28px;">
+          <span class="tbc-eyebrow" id="tbc_libEyebrow">Biblioteca editorială</span>
+          <h2 class="tbc-h2" id="tbc_lessonsTitle">Ghiduri sincere, scurte și fără clișee</h2>
+          <p class="tbc-sub" id="tbc_lessonsSub">Articole scrise de Constantin Ziegler pentru întrebările pe care instituțiile religioase le ocolesc de obicei.</p>
+        </div>
+
+        <div class="tbc-lib-filters" id="tbcLibFilters" role="tablist" aria-label="Library categories"></div>
+        <div class="tbc-lib-grid" id="tbcCarouselGrid"></div>
+
+        <div style="text-align:center;margin-top:26px;">
+          <button type="button" class="tbc-btn-gold" data-enter-app data-jump-tab="explore" id="tbc_lessonsBtn">Deschide biblioteca completă în App →</button>
+        </div>
+
+        <!-- Compact Founder Video + Expandable Popular Community Q&A -->
+        <div class="tbc-story-split" id="tbcQa">
+          <div class="tbc-video-card">
+            <span class="tbc-eyebrow" style="margin-bottom:10px;" id="tbc_videoTag">De ce există această aplicație</span>
+            <h3 style="font-family:var(--font-serif);font-size:1.3rem;margin:0 0 8px;" id="tbc_missionTitle">Misiunea noastră — fără spectacol</h3>
+            <p style="font-size:0.88rem;color:var(--tbc-muted);margin:0 0 14px;line-height:1.55;" id="tbc_missionSub">Pentru oamenii care încă mai caută sens și adevăr, dar s-au săturat de predici rigide.</p>
+            <img class="tbc-mission-cover" src="og-cover.jpg" alt="Not your bible chat" width="1200" height="630" loading="lazy" decoding="async" />
+          </div>
+
+          <div>
+            <h3 style="font-family:var(--font-serif);font-size:1.45rem;margin:0 0 6px;" id="tbc_qaTitle">Întrebări populare din comunitate</h3>
+            <p style="font-size:0.9rem;color:var(--tbc-muted);margin:0 0 16px;" id="tbc_qaSub">Răspunsuri directe — deschide oricare pentru ghidul complet.</p>
+            <div class="tbc-qa-compact">
+              <details class="tbc-qa-acc" open>
+                <summary data-t="qa.q1">Poți să-L iubești pe Isus și totuși să fii epuizat de biserică?</summary>
+                <p data-t="qa.a1">Da. A pune la îndoială un sistem rigid sau o cultură a vinovăției nu înseamnă că ai renunțat la adevăr, la compasiune sau la sens.</p>
+                <a href="../ghid/church-hurt.html" class="tbc-read-more" data-t="qa.readMore">Citește ghidul complet →</a>
+              </details>
+              <details class="tbc-qa-acc">
+                <summary data-t="qa.q2">De ce pare uneori că Dumnezeu este pe modul „Nu deranja”?</summary>
+                <p data-t="qa.a2">Dacă dovada ar fi la fel de copleșitoare ca gravitația, credința ar deveni un reflex de frică, nu o relație liberă.</p>
+                <a href="../ghid/cand-dumnezeu-tace.html" class="tbc-read-more" data-t="qa.readMore">Citește ghidul complet →</a>
+              </details>
+              <details class="tbc-qa-acc">
+                <summary data-t="qa.q3">Este îndoiala un păcat sau dovada că mintea mea funcționează?</summary>
+                <p data-t="qa.a3">De la Toma la Psalmi, Scriptura păstrează necosmetizat strigătul celor care pun întrebări grele. Îndoiala onestă nu e un defect.</p>
+                <a href="../ghid/indoiala-si-credinta.html" class="tbc-read-more" data-t="qa.readMore">Citește ghidul complet →</a>
+              </details>
+              <details class="tbc-qa-acc">
+                <summary data-t="qa.q4">Dacă iert pe cineva, trebuie să accept abuzul din nou?</summary>
+                <p data-t="qa.a4">Nu. Iertarea eliberează inima ta de ranchiună, dar limitele sănătoase și responsabilitatea rămân esențiale.</p>
+                <a href="../ghid/iertare-fara-vinovatie.html" class="tbc-read-more" data-t="qa.readMore">Citește ghidul complet →</a>
+              </details>
+              <details class="tbc-qa-acc">
+                <summary data-t="qa.q5">Ce fac când mă cuprinde anxietatea la 2 noaptea?</summary>
+                <p data-t="qa.a5">Nu ai nevoie de clișee — ai nevoie să încetinești respirația 60 de secunde, să lași jos grijile de mâine și să citești un cuvânt calm.</p>
+                <a href="../ghid/anxietate-si-pace.html" class="tbc-read-more" data-t="qa.readMore">Citește ghidul complet →</a>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="mp-footer">
+    <div>&copy; 2026 "Not your bible chat" &middot; Constantin Ziegler</div>
+    <div style="margin-top:8px;">
+      <a href="../">Acasă</a>
+      <a href="../privacy.html">Confidențialitate</a>
+      <a href="../terms.html">Termeni</a>
+    </div>
+  </footer>
+</body>
+</html>

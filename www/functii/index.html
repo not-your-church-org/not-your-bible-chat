@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funcții — "Not your bible chat"</title>
+  <meta name="description" content="Descoperă funcțiile principale Not Your Bible Chat." />
+  <link rel="stylesheet" href="../brand-tokens.css" />
+  <link rel="stylesheet" href="../landing.css" />
+  <style>
+    body {
+      margin: 0;
+      background: #f6f3ed;
+      color: #182026;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .mp-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(15, 27, 42, 0.96);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 14px 20px;
+    }
+    .mp-header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .mp-brand {
+      color: #fffdf7;
+      text-decoration: none;
+      font-family: Georgia, serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .mp-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+    }
+    .mp-nav a {
+      color: rgba(255, 253, 247, 0.88);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding-bottom: 2px;
+    }
+    .mp-nav a:hover {
+      color: #f5b942;
+    }
+    .mp-hero {
+      background: linear-gradient(125deg, #0f1b2a 0%, #1c3147 100%);
+      color: #fffdf7;
+      padding: 46px 20px;
+      text-align: center;
+    }
+    .mp-hero h1 {
+      margin: 0 0 8px;
+      font-family: Georgia, serif;
+      font-size: clamp(1.9rem, 4vw, 2.7rem);
+      color: #fffdf7;
+    }
+    .mp-hero p {
+      margin: 0 auto;
+      max-width: 660px;
+      color: rgba(255, 253, 247, 0.88);
+    }
+    .tbc-lenses-band {
+      background: #101f30;
+      color: #fffdf7;
+    }
+    .tbc-lenses-band h2, .tbc-lenses-band h3, .tbc-lenses-band p {
+      color: #fffdf7;
+    }
+    .mp-footer {
+      background: #0f1b2a;
+      color: rgba(255, 253, 247, 0.82);
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 0.86rem;
+      margin-top: 32px;
+    }
+    .mp-footer a {
+      color: #f5b942;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="mp-header">
+    <div class="mp-header-inner">
+      <a href="../" class="mp-brand">"Not your bible chat"</a>
+      <nav class="mp-nav" aria-label="Secțiuni">
+        <a href="../">Acasă</a>
+<a href="../functii/" style="color:#f5b942;border-bottom:2px solid #f5b942;">Funcții</a>
+<a href="../lentile/">Lentile</a>
+<a href="../biblioteca/">Bibliotecă</a>
+<a href="../articles/">Articole</a>
+<a href="../questions/">Întrebări</a>
+<a href="../podcast/">Podcast</a>
+<a href="../faq/">FAQ</a>
+      </nav>
+    </div>
+  </header>
+  <div class="mp-hero">
+    <h1>Funcții</h1>
+    <p>Descoperă funcțiile principale Not Your Bible Chat.</p>
+  </div>
+  <main>
+    <section class="tbc-sec" id="tbcFeatures">
+      <div class="tbc-wrap">
+        <div class="tbc-sec-head">
+          <span class="tbc-eyebrow" id="tbc_featEyebrow">Experiența completă</span>
+          <h2 class="tbc-h2" id="tbc_featTitle">Tot ce ai nevoie într-o aplicație matură, fără limbaj de lemn</h2>
+          <p class="tbc-sub" id="tbc_featSub">Combinăm claritatea aplicațiilor biblice moderne cu vocea caldă, autoironia și experiența unui teolog real.</p>
+        </div>
+
+        <div class="tbc-feat-stack">
+          <!-- 01. Chat din biblioteca biblică -->
+          <div class="tbc-feat-row">
+            <div class="tbc-feat-text">
+              <span class="tbc-feat-num" id="tbc_f1Num">01 · CHAT DIN BIBLIOTECĂ, FĂRĂ TABUURI</span>
+              <h3 data-t="features.f1t">Întreabă ce n-ai îndrăznit niciodată la biserică</h3>
+              <p data-t="features.f1p">Când ești copleșit la 2 noaptea sau te lovești de un verset greu, nu primești predici reci — primești context teologic onest, umor cald și liniște practică în câteva secunde.</p>
+              <ul class="tbc-feat-bullets" id="tbc_f1Bullets">
+                <li>Alegi tonul potrivit: Autoironie caldă, Consiliere blândă sau Stand-up teologic</li>
+                <li>Disponibil instant în Română, Engleză și Germană</li>
+                <li>Protecție automată în situații de criză cu numere reale de ajutor</li>
+              </ul>
+              <button type="button" class="tbc-btn-ghost" data-enter-app data-jump-tab="chat" id="tbc_f1Cta">Deschide Chat-ul →</button>
+            </div>
+            <div class="tbc-demo-card tbc-demo-card-warm">
+              <div class="tbc-demo-head">
+                <span data-t="features.f1Eyebrow">Apasă o întrebare reală</span>
+                <span>Bibliotecă</span>
+              </div>
+              <button type="button" class="tbc-neo-pill" data-ask-prompt="Ce spune Biblia când simt anxietate și nu pot dormi?" data-t-prompt="features.f1p1"><span data-t="features.f1b1">💬 Ce spune Biblia despre anxietate?</span><span>→</span></button>
+              <button type="button" class="tbc-neo-pill" data-ask-prompt="M-a rănit biserica. Cum îmi păstrez sufletul întreg?" data-t-prompt="features.f1p2"><span data-t="features.f1b2">💬 M-a rănit biserica, ce fac?</span><span>→</span></button>
+              <button type="button" class="tbc-neo-pill" data-ask-prompt="De ce pare uneori că Dumnezeu tace?" data-t-prompt="features.f1p3"><span data-t="features.f1b3">💬 De ce pare că Dumnezeu tace?</span><span>→</span></button>
+            </div>
+          </div>
+
+          <!-- 02. Quiz Biblic Interactiv (Reversed) -->
+          <div class="tbc-feat-row reverse">
+            <div class="tbc-feat-text">
+              <span class="tbc-feat-num" id="tbc_f2Num">02 · QUIZ INTERACTIV &amp; CURIOZITATE</span>
+              <h3 data-t="features.f2t">Quiz Biblic &amp; descoperiri fără plictiseală</h3>
+              <p data-t="features.f2p">Descoperă Scriptura cu umor sănătos și curiozitate reală — întrebări neașteptate, context istoric clar și explicații scurte care chiar rămân cu tine.</p>
+              <ul class="tbc-feat-bullets" id="tbc_f2Bullets">
+                <li>Întrebări scurte, jucăușe, cu explicație imediată după fiecare răspuns</li>
+                <li>Fără rușine dacă nu știi — aici învățăm relaxat</li>
+                <li>Încercă mini-quiz-ul live chiar aici în dreapta</li>
+              </ul>
+              <button type="button" class="tbc-btn-ghost" data-enter-app data-jump-tab="explore" id="tbc_f2Cta">Joacă Quiz-ul complet în App →</button>
+            </div>
+            <div class="tbc-demo-card tbc-quiz-card">
+              <div class="tbc-demo-head" style="color:#059669;">
+                <span data-t="features.f2Eyebrow">Mini Quiz Live</span>
+                <span>1 / 1</span>
+              </div>
+              <div class="tbc-quiz-bar" aria-hidden="true"><span id="tbcQuizBarFill"></span></div>
+              <div style="font-weight:800;font-size:1.02rem;line-height:1.42;" data-t="features.f2q">Care este cel mai scurt (și mai uman) verset din Noul Testament?</div>
+              <button type="button" class="tbc-neo-pill" data-quiz-opt="wrong"><span data-t="features.f2a">A. „Nu te teme.”</span><span>○</span></button>
+              <button type="button" class="tbc-neo-pill" data-quiz-opt="correct"><span data-t="features.f2b">B. „Isus plângea.” (Ioan 11:35)</span><span>○</span></button>
+              <button type="button" class="tbc-neo-pill" data-quiz-opt="wrong"><span data-t="features.f2c">C. „Dumnezeu este iubire.”</span><span>○</span></button>
+              <div id="tbcQuizFeedback" style="font-size:0.84rem;font-weight:700;color:#059669;min-height:1.25em;"></div>
+            </div>
+          </div>
+
+          <!-- 03. Versete pe Stări & Ritm Zilnic de 3 Minute -->
+          <div class="tbc-feat-row">
+            <div class="tbc-feat-text">
+              <span class="tbc-feat-num" id="tbc_f3Num">03 · VERSETE &amp; RITM ZILNIC DE 3 MINUTE</span>
+              <h3 id="tbc_hubTitle">Versetul potrivit pentru exact ce simți acum</h3>
+              <p id="tbc_hubSub">Un ritm zilnic scurt și blând: check-in de 10 secunde, verset ales pe starea ta, exercițiu de respirație 60s, audio integrat și card PNG de păstrat sau trimis unui prieten.</p>
+              <ul class="tbc-feat-bullets" id="tbc_f3Bullets">
+                <li>Alegi starea ta și primești imediat un cuvânt fără clișee</li>
+                <li>Audio integrat + exercițiu de respirație 4s inspir · 6s expir</li>
+                <li>Carduri vizuale curate gata de salvat pe telefon</li>
+              </ul>
+              <button type="button" class="tbc-btn-ghost" data-enter-app data-jump-tab="today" id="tbc_f3Cta">Vezi Reflecția Zilei →</button>
+            </div>
+            <div class="tbc-demo-card tbc-demo-card-warm">
+              <div class="tbc-demo-head">
+                <span data-t="hub.phoneTag">CHECK-IN INIMĂ</span>
+                <span data-t="hub.phoneTopR">🔥 3 min / zi</span>
+              </div>
+              <div style="font-weight:800;font-size:0.98rem;" data-t="hub.phoneQ">Cum îți simți inima astăzi?</div>
+              <div class="tbc-mood-tabs">
+                <button type="button" class="tbc-mood-btn active" data-hub-mood="anxious" data-t="hub.mood1">😟 Anxios</button>
+                <button type="button" class="tbc-mood-btn" data-hub-mood="grief" data-t="hub.mood2">🕯️ Îndurerat</button>
+                <button type="button" class="tbc-mood-btn" data-hub-mood="doubt" data-t="hub.mood3">🤔 Îndoieli</button>
+              </div>
+              <div class="tbc-mood-reply" id="tbcHubMoodReply">Respiră 4s inspir · 6s expir. „Nu vă îngrijorați de ziua de mâine.” (Matei 6:34) — azi ajunge doar pasul de azi.</div>
+              <div class="tbc-breath-cue">
+                <span id="tbcBreathLabel">🌬️ Exercițiu calm 60s inclus · + Audio</span>
+                <button type="button" class="tbc-btn-gold" style="padding:6px 12px;font-size:0.74rem;" data-enter-app data-jump-tab="today" id="tbcBreathBtn">Deschide →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 04. Jurnal Privat & Vocea unui Om Real (Reversed) -->
+          <div class="tbc-feat-row reverse">
+            <div class="tbc-feat-text">
+              <span class="tbc-feat-num" id="tbc_f4Num">04 · JURNAL PRIVAT &amp; OM REAL ÎN SPATE</span>
+              <h3 data-t="features.f3t">Jurnalul tău offline + vocea unui teolog real</h3>
+              <p data-t-html="features.f3pHtml">Gândurile tale rămân 100% private pe dispozitivul tău, iar fiecare reflecție din aplicație poartă amprenta lui <strong>Constantin Ziegler</strong> (M.A. Teologie, Friedensau · 20+ ani de consiliere). Zero judecată, zero algoritm manipulator.</p>
+              <ul class="tbc-feat-bullets" id="tbc_f4Bullets">
+                <li>Jurnal privat salvat local pe telefon — nimeni altcineva nu îl citește</li>
+                <li>Întrebări blânde de reflecție zilnică pentru claritate emoțională</li>
+                <li>Opțiune reală de conversație umană 1-la-1 prin "Not Your Church"</li>
+              </ul>
+              <button type="button" class="tbc-btn-ghost" data-enter-app data-jump-tab="journal" id="tbc_f4Cta">Deschide Jurnalul Privat →</button>
+            </div>
+            <div class="tbc-demo-card">
+              <div class="tbc-journal-author">
+                <img src="../constantin-ziegler.jpg" width="1024" height="763" alt="Constantin Ziegler" loading="lazy" decoding="async">
+                <div>
+                  <strong style="display:block;font-size:0.9rem;">Constantin Ziegler</strong>
+                  <span style="font-size:0.74rem;color:var(--tbc-muted);" data-t="heroCards.leftRole">M.A. Teologie · Friedensau · Jurnal privat offline</span>
+                </div>
+              </div>
+              <div class="tbc-journal-prompts" id="tbcJournalPrompts"></div>
+              <textarea class="tbc-journal-input" id="tbcJournalDemo" placeholder="Scrie un gând rapid de test — rămâne 100% privat pe dispozitivul tău..."></textarea>
+              <div class="tbc-journal-foot">
+                <span id="tbcJournalLock">🔒 Stocat doar local pe dispozitivul tău</span>
+                <button type="button" class="tbc-btn-dark" style="padding:8px 15px;font-size:0.78rem;" id="tbcJournalGoBtn">Continuă în Jurnal →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="mp-footer">
+    <div>&copy; 2026 "Not your bible chat" &middot; Constantin Ziegler</div>
+    <div style="margin-top:8px;">
+      <a href="../">Acasă</a>
+      <a href="../privacy.html">Confidențialitate</a>
+      <a href="../terms.html">Termeni</a>
+    </div>
+  </footer>
+</body>
+</html>
