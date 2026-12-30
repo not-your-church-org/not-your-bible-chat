@@ -50,19 +50,5 @@
       "type": "image/svg+xml",
       "purpose": "any"
     }
-  ],
-  "screenshots": [
-    {
-      "src": "./img/screens/app-today.webp",
-      "sizes": "390x844",
-      "type": "image/webp",
-      "form_factor": "narrow"
-    },
-    {
-      "src": "./img/screens/app-chat.webp",
-      "sizes": "390x844",
-      "type": "image/webp",
-      "form_factor": "narrow"
-    }
   ]
 }
