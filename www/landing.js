@@ -620,7 +620,7 @@
   function enterAppWithPrompt(promptText, jumpTab) {
     closeOnboarding();
     try {
-      const cur = JSON.parse(localStorage.getItem("nybc_settings") || '{"aiMode":"hybrid","humor":"counseling","geminiKey":""}');
+      const cur = JSON.parse(localStorage.getItem("nybc_settings") || '{"aiMode":"offline","humor":"counseling","geminiKey":""}');
       cur.humor = obTone;
       localStorage.setItem("nybc_settings", JSON.stringify(cur));
       localStorage.setItem("nybc_lang", JSON.stringify(ldLang));

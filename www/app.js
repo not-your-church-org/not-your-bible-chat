@@ -134,14 +134,14 @@
       backupInvalid: "Ungültige Backup-Datei."
     }
   };
-  const ex = () => EXTRA_UI[lang] || EXTRA_UI.ro;
+  const ex = () => EXTRA_UI[lang] || EXTRA_UI.en;
 
   const FREE_DAILY_AI_LIMIT = 5;
 
   const CURRENCIES = {
-    RON: { label: "200 lei / an", short: "Pro", free: "0 lei" },
-    EUR: { label: "200 € / Jahr", short: "Pro", free: "0 €" },
-    USD: { label: "$200 / yr", short: "Pro", free: "$0" }
+    RON: { label: "0 lei", short: "Free", free: "0 lei" },
+    EUR: { label: "0 €", short: "Free", free: "0 €" },
+    USD: { label: "$0", short: "Free", free: "$0" }
   };
 
   const store = {
@@ -185,7 +185,7 @@
   /* ==================== APP STATE ==================== */
   const urlLang = (new URLSearchParams(location.search).get("lang") || "").toLowerCase().trim();
   let lang = "en";
-  if (!UI[lang]) lang = "ro";
+  if (!UI[lang]) lang = "en";
 
   let selectedCurrency = UI[urlLang]
     ? urlLang === "ro"
@@ -1145,16 +1145,9 @@
     if (adminUnlocked) {
       pill.textContent = t.quotaAdmin;
       pill.className = "quota-pill pro";
-    } else if (isNativeApp()) {
-      pill.textContent = "✓ AI Live 24/7";
-      pill.className = "quota-pill pro";
-    } else if (supporter.active) {
-      pill.textContent = t.quotaUnlimited;
-      pill.className = "quota-pill pro";
     } else {
-      const left = remainingFreeAI();
-      pill.textContent = t.quotaFree.replace("{left}", String(left));
-      pill.className = "quota-pill";
+      pill.textContent = t.aiOptOffline || "Local library · Free";
+      pill.className = "quota-pill pro";
     }
 
     if (isNativeApp()) {
@@ -1326,82 +1319,6 @@
     }
 
     // Policy alignment: local-library only — no remote AI backend and no personal Gemini API calls.
-    return null;
-
-    if (!settings.geminiKey && canUseRemoteApi()) {
-      trackMetric("chat_sent");
-      const payload = JSON.stringify({
-        messages: recentMessages,
-        lang,
-        tone: settings.humor === "counseling" ? "gentle" : "playful"
-      });
-      let res = await fetch(apiEndpoint("/api/chat"), {
-        method: "POST",
-        headers: await netlifyApiHeaders(),
-        body: payload
-      });
-      if (res.status === 401) {
-        nybcToken = "";
-        store.set("nybc_token", "");
-        await syncServerStatus(true);
-        res = await fetch(apiEndpoint("/api/chat"), {
-          method: "POST",
-          headers: await netlifyApiHeaders(),
-          body: payload
-        });
-      }
-      if (res.status === 429) {
-        serverStatus.loaded = true;
-        serverStatus.remaining = 0;
-        updateSupporterUI();
-        syncServerStatus();
-        return { limitHit: true };
-      }
-      if (res.ok) {
-        const remHdr = res.headers.get("x-nybc-remaining");
-        if (remHdr != null && remHdr !== "" && Number.isFinite(Number(remHdr))) {
-          serverStatus.loaded = true;
-          serverStatus.remaining = Number(remHdr);
-        }
-        const replyText = (await res.text()).trim();
-        if (replyText) {
-          if (!serverStatus.loaded && !hasUnlimitedAI()) {
-            dailyUsage.count += 1;
-            store.set("nybc_ai_usage", dailyUsage);
-          }
-          updateSupporterUI();
-          schedulePremiumSync();
-          return {
-            ref: res.headers.get("x-nybc-crisis") === "1" ? "Crisis Help" : "Not Your Bible Chat · AI",
-            text: replyText,
-            moral: ""
-          };
-        }
-      }
-    }
-
-    if (settings.geminiKey) {
-      const langName = lang === "ro" ? "Romanian" : lang === "de" ? "German" : "English";
-      const sys = `You are Constantin Daniel Ziegler (20+ years counseling, M.A. Theology, Founder of "Not Your Church"). Reply in ${langName} with sparkling humor, warm self-irony, playful sarcasm at rigid religious pomp (never cruel to people), radical tolerance, optimism, and honest historical Bible context.`;
-      const endpoint = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent";
-      const res = await fetch(endpoint, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "x-goog-api-key": settings.geminiKey
-        },
-        body: JSON.stringify({
-          system_instruction: { parts: [{ text: sys }] },
-          contents: [{ role: "user", parts: [{ text: question }] }]
-        })
-      });
-      if (res.ok) {
-        const data = await res.json();
-        const text = data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
-        if (text) return { ref: "Gemini AI · Constantin Ziegler", text, moral: "" };
-      }
-    }
-
     return null;
   }
 
@@ -2429,7 +2346,7 @@
   }
 
   function applyLanguage(newLang) {
-    lang = UI[newLang] ? newLang : "ro";
+    lang = UI[newLang] ? newLang : "en";
     store.set("nybc_lang", lang);
     document.documentElement.lang = lang;
     updateChatSafetyBar();
