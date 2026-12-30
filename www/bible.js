@@ -88,20 +88,7 @@ function renderComment(text) {
   return out;
 }
 
-const VERSE_MEDIA = {
-  "JHN.1.1": {
-    videos: {
-      ro: "/media/gen-1-1-ro.mp4",
-      en: "/media/gen-1-1-en.mp4",
-      de: "/media/gen-1-1-de.mp4",
-    },
-    gallery: [
-      { src: "/bible/img/john-1-1-cosmos.svg", alt: { ro: "Cosmos & Big Bang", en: "Cosmos & Big Bang", de: "Kosmos & Urknall" } },
-      { src: "/bible/img/john-1-1-fridge.svg", alt: { ro: "Frigiderul filosofic", en: "Philosophical Fridge", de: "Philosophischer Kühlschrank" } },
-      { src: "/bible/img/john-1-1-agi.svg", alt: { ro: "Audit AGI pe Ioan 1:1", en: "AGI Audit on John 1:1", de: "AGI-Audit zu Johannes 1,1" } },
-    ],
-  },
-};
+const VERSE_MEDIA = {};
 
 function renderVerseMedia(verseKey) {
   const media = VERSE_MEDIA[verseKey];

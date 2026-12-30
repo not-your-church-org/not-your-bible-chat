@@ -671,7 +671,7 @@
         "Bibliotecă gratuită · 0 reclame",
         "Privat, fără vinovăție · Web, iOS & Android"
       ],
-      deviceStatus: "Demo",
+      deviceStatus: "Preview · Local library",
       tonePlayful: "😏 Ironie",
       toneGentle: "🤍 Blând",
       devicePromptsLbl: "Testează o întrebare reală chiar aici:",
@@ -764,7 +764,7 @@
         "Free library · 0 ads",
         "Private, guilt-free · Web, iOS & Android"
       ],
-      deviceStatus: "Demo",
+      deviceStatus: "Preview · Local library",
       tonePlayful: "😏 Witty",
       toneGentle: "🤍 Gentle",
       devicePromptsLbl: "Tap a real question to test right here:",
@@ -857,7 +857,7 @@
         "Kostenlose Bibliothek · 0 Werbung",
         "Privat & schuldfrei · Web, iOS & Android"
       ],
-      deviceStatus: "Demo",
+      deviceStatus: "Preview · Local library",
       tonePlayful: "😏 Ironie",
       toneGentle: "🤍 Sanft",
       devicePromptsLbl: "Tippe hier auf eine echte Frage:",
